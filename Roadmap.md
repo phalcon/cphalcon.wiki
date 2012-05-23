@@ -4,6 +4,7 @@ This is our roadmap, feel free to add other things you consider or help with alr
  <tr>
      <th>Description</th>
      <th>Version</th>
+     <th>Status</th>
  </tr>
  <tr>
      <td>Caching of result-sets with Memcached (ORM)</td>
