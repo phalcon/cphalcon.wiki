@@ -1,5 +1,10 @@
 This is our roadmap, feel free to add other things you consider or help with already ones:
 
+<table>
+ <tr><th>Description</th></tr>
+ <tr><th>Version</th></tr>
+</table>
+
 * Caching of result-sets with Memcached (ORM)
 * Virtual foreign keys (ORM)
 * Auth component to control active identities within applications
