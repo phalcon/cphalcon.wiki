@@ -1,14 +1,43 @@
 This is our roadmap, feel free to add other things you consider or help with already ones:
 
 <table>
- <tr><th>Description</th></tr>
- <tr><th>Version</th></tr>
+ <tr>
+     <th>Description</th>
+     <th>Version</th>
+ </tr>
+ <tr>
+     <td>Caching of result-sets with Memcached (ORM)</td>
+     <td>0.4.0</td> 
+     <td>Started</td>
+ </tr>
+ <tr>
+     <td>Virtual foreign keys (ORM)</td>
+     <td>0.4.0</td>
+     <td>Completed</td>
+ </tr>
+ <tr>
+     <td>Auth component to control active identities within applications</td>
+     <td>0.4.x</td>
+     <td>Pending</td>
+ </tr>
+ <tr>
+     <td>Multilingual support with a component for Translation based on messages</td>
+     <td>0.4.x</td>
+     <td>Pending</td>
+ </tr>
+ <tr>
+     <td>A router adapter based on regular expressions</td>
+     <td>0.4.x</td>
+     <td>Pending</td>
+ </tr>
+ <tr>
+     <td>Persistent storage of model meta-data (ORM)</td>
+     <td>0.4.x</td>
+     <td>Pending</td>
+ </tr>
+ <tr>
+     <td>Support for PostgreSQL (DB)</td>
+     <td>0.5.x</td>
+     <td>Pending</td>
+ </tr>
 </table>
-
-* Caching of result-sets with Memcached (ORM)
-* Virtual foreign keys (ORM)
-* Auth component to control active identities within applications
-* Multilingual support with a component for Translation based on messages
-* A router adapter based on regular expressions 
-* Persistent storage of model meta-data (ORM)
-* Support for PostgreSQL (DB) 
