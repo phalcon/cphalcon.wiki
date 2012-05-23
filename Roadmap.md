@@ -1,4 +1,4 @@
-This is our roadmap, feel free to add other things you consider or help with already ones:
+This is our roadmap, feel free to add other things you consider important or necessary or help with existing ones:
 
 <table>
  <tr>
