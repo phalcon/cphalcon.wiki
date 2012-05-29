@@ -24,7 +24,7 @@ This is our roadmap, feel free to add other things you consider important or nec
  <tr>
      <td>Multilingual support with a component for Translation based on messages</td>
      <td>0.4.x</td>
-     <td>Pending</td>
+     <td>Started</td>
  </tr>
  <tr>
      <td>A router adapter based on regular expressions</td>
@@ -34,10 +34,20 @@ This is our roadmap, feel free to add other things you consider important or nec
  <tr>
      <td>Persistent storage of model meta-data (ORM)</td>
      <td>0.4.x</td>
-     <td>Pending</td>
+     <td>Started</td>
  </tr>
  <tr>
      <td>Support for PostgreSQL (DB)</td>
+     <td>0.5.x</td>
+     <td>Pending</td>
+ </tr>
+ <tr>
+     <td>Define Classes in a Phalcon Namespace</td>
+     <td>0.5.x</td>
+     <td>Pending</td>
+ </tr>
+ <tr>
+     <td>Read annotations from controllers to define routes</td>
      <td>0.5.x</td>
      <td>Pending</td>
  </tr>
