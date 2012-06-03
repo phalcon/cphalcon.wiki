@@ -32,14 +32,14 @@ This is our roadmap, feel free to add other things you consider important or nec
  <tr>
      <td>Multilingual support with a component for Translation based on messages</td>
      <td>0.4.x</td>
-     <td>Started</td>
+     <td>Completed</td>
      <td></td>
      <td></td>
  </tr>
  <tr>
      <td>A router adapter based on regular expressions</td>
      <td>0.4.x</td>
-     <td>Pending</td>
+     <td>Completed</td>
      <td></td>
      <td></td>
  </tr>
