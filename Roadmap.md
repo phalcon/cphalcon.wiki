@@ -10,8 +10,8 @@ This is our roadmap, feel free to add other things you consider important or nec
  </tr>
  <tr>
      <td>Caching of result-sets with Memcached (ORM)</td>
-     <td>0.4.0</td> 
-     <td>Started</td>
+     <td>0.4.1</td> 
+     <td>Completed</td>
      <td></td>
      <td></td>
  </tr>
@@ -31,28 +31,28 @@ This is our roadmap, feel free to add other things you consider important or nec
  </tr>
  <tr>
      <td>Multilingual support with a component for Translation based on messages</td>
-     <td>0.4.x</td>
+     <td>0.4.0</td>
      <td>Completed</td>
      <td></td>
      <td></td>
  </tr>
  <tr>
      <td>A router adapter based on regular expressions</td>
-     <td>0.4.x</td>
+     <td>0.4.0</td>
      <td>Completed</td>
      <td></td>
      <td></td>
  </tr>
  <tr>
      <td>Persistent storage of model meta-data (ORM)</td>
-     <td>0.4.x</td>
-     <td>Started</td>
+     <td>0.4.1</td>
+     <td>Completed</td>
      <td></td>
      <td></td>
  </tr>
  <tr>
      <td>Support for PostgreSQL (DB)</td>
-     <td>0.5.x</td>
+     <td>0.4.2</td>
      <td>Pending</td>
      <td></td>
      <td></td>
