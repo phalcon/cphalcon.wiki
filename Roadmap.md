@@ -53,7 +53,7 @@ This is our roadmap, feel free to add other things you consider important or nec
  <tr>
      <td>Support for PostgreSQL (DB)</td>
      <td>0.4.2</td>
-     <td>Pending</td>
+     <td>Completed</td>
      <td></td>
      <td></td>
  </tr>
