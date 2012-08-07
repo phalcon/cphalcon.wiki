@@ -111,20 +111,20 @@ public/index.php:
 A controller would look like this:
 
 apps/backend/controllers/ProductsController.php
-<?php
+    <?php
 
-namespace Store\Backend\Controllers;
+    namespace Store\Backend\Controllers;
 
-use Phalcon\Mvc\Controller;
+    use Phalcon\Mvc\Controller;
 
-class ProductsController extends Controller
-{
+    class ProductsController extends Controller
+    {
 
-    public function indexAction(){
+        public function indexAction(){
+
+        }
 
     }
-
-}
 
 General considerations:
 
