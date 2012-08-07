@@ -1,66 +1,66 @@
-Here's the HMVC proposal (a bit inspired in ZF2) but in the Phalcon style, if you have some extra time, please give us your comments before start developing it.
+Here's the Multi-Module applications proposal.
 
 Let's pretend we have a directory structure like this:
 
-apps/
-   default/
-     config/
-     controllers/
-     models/
-     views/
-     Module.php
-   backend/
-     config/
-     controllers/
-     models/
-     views/
-     Module.php
-   frontend/
-     config/
-     controllers/
-     models/
-     views/
-     Module.php
-public/
-   js/
-   css/
-   index.php
+    apps/
+       default/
+         config/
+         controllers/
+         models/
+         views/
+         Module.php
+       backend/
+         config/
+         controllers/
+         models/
+         views/
+         Module.php
+       frontend/
+         config/
+         controllers/
+         models/
+         views/
+         Module.php
+    public/
+       js/
+       css/
+       index.php
 
 There are a directory called "apps" which contains applications or modules. Each of them have the usual MVC directories. The Module.php file contains a Module definition, for instance:
 
 apps/backend/Module.php:
 
-<?php
+    <?php
 
-namespace Store\Backend;
+    namespace Store\Backend;
 
-use Phalcon\Mvc\ModuleDefinition;
-use Phalcon\Loader as Loader;
-use Phalcon\Config\Adapter\Ini as Config;
+    use Phalcon\Mvc\ModuleDefinition;
+    use Phalcon\Loader as Loader;
+    use Phalcon\Config\Adapter\Ini as Config;
 
-//a module implements the ModuleDefinition interface, ensuring that registerAutoloaders and getConfig are implemented
-class Module implements ModuleDefinition {
+    //a module implements the ModuleDefinition interface, ensuring that registerAutoloaders and getConfig are  implemented
+    class Module implements ModuleDefinition {
    
-    //This method register autoloaders for MVC locations and other user stuff
-    public function registerAutoloaders(){
+        //This method register autoloaders for MVC locations and other user stuff
+        public function registerAutoloaders(){
 
-        $loader = new Loader();
+            $loader = new Loader();
 
-        $loader->registerNamespaces(array(
-            'Store\Backend\Controllers' => 'apps/backend/controllers/'
-            'Store\Backend\Models' => 'apps/backend/models/'
-        ));
+            $loader->registerNamespaces(array(
+                'Store\Backend\Controllers' => 'apps/backend/controllers/'
+                'Store\Backend\Models' => 'apps/backend/models/'
+            ));
 
-        $loader->register();
+            $loader->register();
+
+        }
+
+        //This method returns the configuration object for this module
+        public function getConfig(){
+            return new Config('app/config/config.ini');
+        }
 
     }
-
-    //This method returns the configuration object for this module
-    public function getConfig(){
-        return new Config('app/config/config.ini');
-    }
-
-}
 
 Now the bootstrap, the idea is introduce a new component Phalcon\Mvc\Orchestrator, which allows to register module definitions, a router will indicate which module/controller/action should be executed:
 
