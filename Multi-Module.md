@@ -64,49 +64,49 @@ apps/backend/Module.php:
 
 Now the bootstrap, the idea is introduce a new component Phalcon\Mvc\Orchestrator, which allows to register module definitions, a router will indicate which module/controller/action should be executed:
 
-public/index.php
-<?php
+public/index.php:
+    <?php
 
-use Phalcon\Router\Regex as Router;
-use Phalcon\Mvc\Orchestrator as MvcOrchestrator;
+    use Phalcon\Router\Regex as Router;
+    use Phalcon\Mvc\Orchestrator as MvcOrchestrator;
 
-try {
+    try {
 
-    // Create a router
-    $router = new Router();
+        // Create a router
+        $router = new Router();
 
-    //register some routes defining module/controller/action
-    $router->add("/admin/products/:action", array(
-        'module' => 'backend',
-        'controller' => 'Store\Backend\Controllers\Products',
-        'action' => 1
-    ));
+        //register some routes defining module/controller/action
+        $router->add("/admin/products/:action", array(
+            'module' => 'backend',
+            'controller' => 'Store\Backend\Controllers\Products',
+            'action' => 1
+        ));
 
-    $router->add("/welcome", array(
-        'module' => 'default',
-        'controller' => 'Store\Default\Controllers\Index',
-        'action' => 'index'
-    ));
+        $router->add("/welcome", array(
+            'module' => 'default',
+            'controller' => 'Store\Default\Controllers\Index',
+            'action' => 'index'
+        ));
 
-    //this class orchestrate the entire MVC flow
-    $orchestrator = new MvcOrchestrator();
+        //this class orchestrate the entire MVC flow
+        $orchestrator = new MvcOrchestrator();
 
-    //set the router
-    $orchestrator->setRouter($router);
+        //set the router
+        $orchestrator->setRouter($router);
 
-    //register the modules and their definitions
-    $orchestrator->registerModules(array(
-        'default' => '../apps/default/Module.php',
-        'backend' => '../apps/backend/Module.php',
-        'frontend' => '../apps/frontend/Module.php' 
-    ))
+        //register the modules and their definitions
+        $orchestrator->registerModules(array(
+            'default' => '../apps/default/Module.php',
+            'backend' => '../apps/backend/Module.php',
+            'frontend' => '../apps/frontend/Module.php' 
+        ));
 
-    $orchestrator->handle();   
+        $orchestrator->handle();   
 
-}
-catch(Phalcon\Exception $e){
-    echo $e->getMessage();
-}
+    }
+    catch(Phalcon\Exception $e){
+        echo $e->getMessage();
+    }
 
 A controller would look like this:
 
