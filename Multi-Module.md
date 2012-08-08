@@ -57,7 +57,7 @@ apps/backend/Module.php:
 
         //This method returns the configuration object for this module
         public function getConfig(){
-            return new Config('app/config/config.ini');
+            return new Config('app/backend/config/config.ini');
         }
 
     }
