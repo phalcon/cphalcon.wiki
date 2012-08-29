@@ -8,3 +8,6 @@ Download area: http://www.phalconphp.com/download
 
 Google Groups: https://groups.google.com/forum/#!forum/phalcon
 
+
+* [List of examples](wiki/PhalconPHP-Examples)
+* [Projects using PhalconPHP](wiki/Projects-using-PhalconPHP)
