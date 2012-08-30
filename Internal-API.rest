@@ -2,7 +2,7 @@ The aim of this document is to explain the functions used internally in the deve
 
 General Considerations
 ----------------------
-The way the code is written is not the usual, if you compare the code of Phalcon with other extensions you'll see a huge diference, this has several objectives:
+The way the code is written is not the usual, if you compare the code of Phalcon with other extensions you'll see a huge difference, this has several objectives:
 
 * `Don't repeat yourself <http://en.wikipedia.org/wiki/Don%27t_repeat_yourself>`_, if PHP has a functionality already developed, why do not simply use it? 
 * Writing the code more in a PHP style, this will help to PHP developers to introspect easily understanding the internals of PHP objects. `Reflection <http://en.wikipedia.org/wiki/Reflection_%28computer_programming%29>`_
@@ -108,7 +108,7 @@ PHP is a dynamic language, we can do almost any operation between two variables,
 	PHALCON_INIT_VAR(second_var);
 	ZVAL_LONG(second_var, 150);
 
-	//add_function will make the neccesary convertions to produce the addition
+	//add_function will make the necessary conversions to produce the addition
 	PHALCON_INIT_VAR(result);
 	add_function(result, first_var, second_var);
 
@@ -138,8 +138,11 @@ Concatenation is one of the most common operations we do in PHP. However using t
 	PHALCON_INIT_VAR(space);
 	ZVAL_STRING(space, " ", 1);
 
-	PHALCON_INIT_VAR(final_part);
-	concat_function(final_part, space, day);
+	PHALCON_INIT_VAR(second_part);
+	concat_function(second_part, space, day);
+
+	PHALCON_INIT_VAR(today);
+	concat_function(today, first_part, second_part);
 
 Another way to do that is use sprintf, in this case, you need to be completely sure that the variables have all string types:
 
@@ -154,11 +157,11 @@ Another way to do that is use sprintf, in this case, you need to be completely s
 	PHALCON_INIT_VAR(day);
 	ZVAL_STRING(day, "1", 1);
 
-	final_string = emalloc(sizeof(char)*(Z_STRLEN_P(month)+Z_STRLEN_P(day)+24)));
+	final_string = emalloc(sizeof(char)*(Z_STRLEN_P(month)+Z_STRLEN_P(day)+12)));
 	sprintf(final_string, "Today is %s %s", Z_STRVAL_P(month), Z_STRVAL_P(day));
 
 	PHALCON_INIT_VAR(final);
-	ZVAL_STRING(final, final_string, 0);
+	ZVAL_STRING(final, final_string, 0);	
 
 It's short, but if some of your variables aren't string you will get a segmentation fault or an unexpected behavior.
 
@@ -172,8 +175,8 @@ To help to solve this problem, we have created a set of macros to concatenate zv
 	PHALCON_INIT_VAR(day);
 	ZVAL_STRING(day, "1", 1);
 
-	PHALCON_INIT_VAR(result);
-	PHALCON_CONCAT_SVSV(result, "Today is", month, " ", day);
+	PHALCON_INIT_VAR(today);
+	PHALCON_CONCAT_SVSV(today, "Today is", month, " ", day);
 
 Other examples:
 
@@ -232,6 +235,66 @@ Mixing both string and number indexes:
 
 	//Removing an existing index unset($fruits["my-index"]);
 	phalcon_array_unset_string(fruits, SL("my-index")+1);
+
+Calling Functions
+-----------------
+Calling functions is another common action we do when create programs in PHP. Although many functions may be called directly using its internal function pointer in C, others can simply being called using the PHP userland. For example:
+
+.. code-block:: c
+
+	//$length = strlen(some_variable);
+
+	PHALCON_INIT_VAR(length);
+	PHALCON_CALL_FUNC_PARAMS_1(length, "strlen", some_variable);
+
+The macro PHALCON_CALL_FUNC_PARAMS_1 calls functions that requires 1 parameter returning a value. There are another macros to call functions in the PHP userland:
+
+.. code-block:: c
+
+	//Calling substr() with its 3 arguments returning the substring into part
+	PHALCON_INIT_VAR(part);
+	PHALCON_CALL_FUNC_PARAMS_3(part, "substr", some_variable, start, length);
+
+	//Calling ob_start(), this function does not return anything
+	PHALCON_CALL_FUNC_NORETURN("ob_start");
+	
+	//Closing a file with fclose
+	PHALCON_CALL_FUNC_PARAMS_1_NORETURN("fclose", file_handler);
+
+As mentioned above, PHP already has many things going, the fact that an extension in C, does not mean we going to reinvent the wheel all over again develop. Also worth saying that we also try to avoid using very low-level features of C, if PHP already has its own version. PHP functions help us get a behavior similar to that programming in the PHP would. In this way we avoid possible errors and as result the framework works as if it were PHP. 
+
+The following code opens a file in C and write something on it. Its functionality is limited because it only works on local files:
+
+.. code-block:: c
+
+	FILE * pFile;
+	pFile = fopen ("myfile.txt","w");
+	if (pFile != NULL) {
+		fputs ("fopen example",pFile);
+		fclose (pFile);
+	}
+
+Now write the same code using the PHP userland:
+
+.. code-block:: c
+
+	PHALCON_INIT_VAR(mode);
+	ZVAL_STRING(mode, "w", 1);
+	
+	PHALCON_INIT_VAR(file_handler);
+	PHALCON_CALL_FUNC_PARAMS_2(file_handler, "fopen", file_path, mode);
+
+	if (PHALCON_IS_NOT_FALSE(file_handler)) {
+
+		PHALCON_INIT_VAR(text);
+		ZVAL_STRING(text, "fopen example", 1);
+
+		PHALCON_CALL_FUNC_PARAMS_2_NORETURN("fputs", file_handler, text);
+
+		PHALCON_CALL_FUNC_PARAMS_1_NORETURN("fclose", file_handler);
+	}	
+
+Although both codes perform the same task, the former is more powerful as it could open a PHP stream, a file in a URL or a local file.We can also write the same code using the PHP API, without losing functionality. However the above code is more familiar if we are primarily PHP developers.
 
 Object Instantiation
 --------------------
