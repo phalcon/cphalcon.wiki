@@ -6,5 +6,5 @@ We have developed a number of features to help the programmer to write code more
 
 The way the code is written is not the usual, this has several objectives:
 
-* Don't repeat yourself, if PHP has a functionality already developed, why not simply use it? `http://en.wikipedia.org/wiki/Don%27t_repeat_yourself`
+* `Don't repeat yourself <http://en.wikipedia.org/wiki/Don%27t_repeat_yourself>`, if PHP has a functionality already developed, why do not simply use it? 
 * 
