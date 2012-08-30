@@ -7,8 +7,8 @@ Here are some useful links:
 * [Google Groups](https://groups.google.com/forum/#!forum/phalcon)
 
 **Documentation**
-* [Latest Documentation]http://docs.phalconphp.com/en/latest/index.html
-* [Internal API]https://github.com/phalcon/cphalcon/wiki/Internal-API
+* [Latest Documentation](http://docs.phalconphp.com/en/latest/index.html)
+* [Internal API](https://github.com/phalcon/cphalcon/wiki/Internal-API)
 
 **Usage**
 * [List of examples](wiki/PhalconPHP-Examples)
