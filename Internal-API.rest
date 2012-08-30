@@ -17,9 +17,8 @@ Phalcon API is based on the Zend API, but we have added more features to facilit
 
 Common Structures
 -----------------
-Some concepts before you begin:
 
-**Zvals**
+**Zvals:**
 Most variables used in the framework are Zvals. Each value within a PHP application is a zval. The Zvals are polymorphic structures, ie a zval can have any value (string, long, double, array, etc.). Inspecting some code you will see that most variables are declared Zvals. PHP has scalar data types (string, null, bool, long and double) and non-scalar data types (arrays and objects). There is a way to assign a value the zval according to the data type:
 
 .. code-block:: c
@@ -39,7 +38,7 @@ Most variables used in the framework are Zvals. Each value within a PHP applicat
 	PHALCON_INIT_VAR(is_alive);
 	ZVAL_BOOL(is_alive, false);	
 
-**Zend Class Entries**
+**Zend Class Entries:**
 Another common structure we used is the zend class entry. That structure help us to describe a class, its name, method, default properties, etc.
 
 .. code-block:: c
@@ -78,7 +77,7 @@ By this way, we can be sure that  all the memory allocated will be freed, avoidi
 
 Variable Creation
 -----------------
-As noted above, all variables must be initialized before use. Even should be reset again when we change its value, for example:
+As noted above, all variables must be initialized before use. Even, it should be reset again when we change its value, for example:
 
 .. code-block:: c
 
@@ -93,7 +92,30 @@ As noted above, all variables must be initialized before use. Even should be res
 	PHALCON_INIT_VAR(some_number);
 	ZVAL_LONG(some_number, 100);
 
-When declaring the variables is important initialize them to NULL. By doing this, PHALCON_INIT_VAR will know if the variable needs memory or it already have memory allocated.
+Working with Arrays
+-------------------
+Although the Zend API, and provides various functions for working with arrays, with Phalcon API we added other. Specifically helping to maintain the reference counting correctly:
+
+.. code-block:: c
+
+	//Declare the variable
+	zval fruits = NULL;
+
+	PHALCON_INIT_VAR(fruits);
+	array_init(fruits);
+
+	//Adding items to the array
+	add_next_index_stringl(fruits, SL("apple"), 1);
+	add_next_index_stringl(fruits, SL("orange"), 1);
+	add_next_index_stringl(fruits, SL("lemon"), 1);
+	add_next_index_stringl(fruits, SL("banana"), 1);
+
+	//Get the first item in the array $fruits[0]
+	PHALCON_INIT_VAR(first_item);
+	phalcon_array_fetch_long(&first_item, fruits, 0, PH_NOISY_CC);
+
+
+When declaring the variables is important to initialize them to NULL. By doing this, PHALCON_INIT_VAR will know if the variable needs memory or it already have memory allocated.
 
 Object Instantiation
 --------------------
@@ -133,3 +155,4 @@ Or building the exception manually and then throwing it:
 	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(exception, "__construct", exception_message, PH_CHECK);
 	phalcon_throw_exception(exception TSRMLS_CC);
 	return;
+
