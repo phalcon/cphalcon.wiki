@@ -92,6 +92,26 @@ As noted above, all variables must be initialized before use. Even, it should be
 	PHALCON_INIT_VAR(some_number);
 	ZVAL_LONG(some_number, 100);
 
+When declaring the variables is important to initialize them to NULL. By doing this, PHALCON_INIT_VAR will know if the variable needs memory or it already have memory allocated.
+
+Operations between Variables
+----------------------------
+PHP is a dynamic language, we can do almost any operation between two variables, regardless of type. Sometimes we do not know exactly the type of data that have the variables, using the zend api we can do operations between them seamlessly:
+
+.. code-block:: c
+
+	//First variable is string but it's a numeric string
+	PHALCON_INIT_VAR(first_var);
+	ZVAL_STRING(first_var, "100.10", 1);
+
+	//Second variable is long
+	PHALCON_INIT_VAR(second_var);
+	ZVAL_LONG(second_var, 150);
+
+	//add_function will make the neccesary convertions to produce the addition
+	PHALCON_INIT_VAR(result);
+	add_function(result, first_var, second_var);
+
 Working with Arrays
 -------------------
 Although the Zend API, and provides various functions for working with arrays, with Phalcon API we added other. Specifically helping to maintain the reference counting correctly:
@@ -114,8 +134,7 @@ Although the Zend API, and provides various functions for working with arrays, w
 	PHALCON_INIT_VAR(first_item);
 	phalcon_array_fetch_long(&first_item, fruits, 0, PH_NOISY_CC);
 
-
-When declaring the variables is important to initialize them to NULL. By doing this, PHALCON_INIT_VAR will know if the variable needs memory or it already have memory allocated.
+Mixing both string and 
 
 Object Instantiation
 --------------------
@@ -155,4 +174,3 @@ Or building the exception manually and then throwing it:
 	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(exception, "__construct", exception_message, PH_CHECK);
 	phalcon_throw_exception(exception TSRMLS_CC);
 	return;
-
