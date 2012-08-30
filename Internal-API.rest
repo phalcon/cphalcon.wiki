@@ -2,17 +2,30 @@ The aim of this document is to explain the functions used internally in the deve
 
 General Considerations
 ----------------------
-We have developed a number of features to help the programmer to write code more interoperable with PHP in a easier way.
-
-The way the code is written is not the usual, this has several objectives:
+The way the code is written is not the usual, if you compare the code of Phalcon with other extensions you'll see a huge diference, this has several objectives:
 
 * `Don't repeat yourself <http://en.wikipedia.org/wiki/Don%27t_repeat_yourself>`_, if PHP has a functionality already developed, why do not simply use it? 
-* Writing the code more PHP like, will help to PHP developers to introspect easily understanding the internals of PHP objects. `Reflection <http://en.wikipedia.org/wiki/Reflection_%28computer_programming%29>`_
-* Help the developer to obtain more human backtraces
+* Writing the code more in a PHP style, this will help to PHP developers to introspect easily understanding the internals of PHP objects. `Reflection <http://en.wikipedia.org/wiki/Reflection_%28computer_programming%29>`_
+* Help the Phalcon user to obtain more human backtraces
+* Avoid dealing with low-level issues, whenever possible.
+
+Phalcon API
+-----------
+We, the creators of Phalcon, are mainly PHP programmers, we are lazy and do not want to deal 100% of the time with low-level details and segmentation faults. Moreover we want a fast and stable framework. For this reason we have created the Phalcon API. The use of this API helps us to write C code in a PHP style. We have developed a number of functions to help the programmer to write code more interoperable with PHP in a easier way.
+
+Phalcon API is based on the Zend API, but we have added more features to facilitate the work. Phalcon is a very large project, frameworks need to be developed and improved every day, the Phalcon API helps us write code in C more stable and familiar to PHP developers.
+
+Concepts
+--------
+Some concepts before you begin:
+
+Zvals
+^^^^^
+Most variables used in the framework are Zvals. Each value within a PHP application is a zval. The Zvals are polymorphic structures, ie a zval can have any value (string, long, double, array, etc.). 
 
 Memory Management
 -----------------
-As you know, the memory management in C is all manual. Within a PHP extension, we can leverage the use of the Zend Memory Manager, however management remains manual.
+As you may know, the memory management in C is all manual. Within a PHP extension, we can leverage the use of the Zend Memory Manager, however management remains manual.
 
 To help in the creation of Phalcon, we have created a memory manager that basically track every variable allocated in order to free it before exit the active method:
 
@@ -38,16 +51,24 @@ By this way, we can be sure that  all the memory allocated will be freed, avoidi
 
 Object Instantiation
 --------------------
+Instantiate objects of the framework classes is easy:
+
+	PHALCON_INIT_VAR(route);
+	object_init_ex(route, phalcon_mvc_router_route_ce);
+		
+	PHALCON_INIT_VAR(pattern);
+	ZVAL_STRING(pattern, "#^/([a-zA-Z0-9\\_]+)[/]{0,1}$#", 1);
+	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(route, "__construct", pattern,PH_CHECK);
+
 
 Throwing Exceptions
 -------------------
-When you throw an exception using the PHALCON API, the current flow of execution will be stopped, returning to the last PHP code block when a Phalcon method where called.
+When you throw an exception using the Phalcon API, the current flow of execution will be stopped, returning to the last PHP code block when a Phalcon method where called.
 
 There two ways to throw exceptions, the first, when the exception object only receives a string as parameter:
 
 .. code-block:: c
 
-	//
 	PHALCON_THROW_EXCEPTION_STR(phalcon_exception_ce, "Hey this is an exception");
 
 
@@ -65,3 +86,4 @@ Or building the exception manually and then throwing it:
 	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(exception, "__construct", exception_message, PH_CHECK);
 	phalcon_throw_exception(exception TSRMLS_CC);
 	return;
+
