@@ -22,17 +22,46 @@ For example:
 
 	PHP_METHOD(Phalcon_Some_Component, sayHello){
 
-		zval *gretting = NULL;
+		zval *greeting = NULL;
 
 		PHALCON_MM_GROW();
 		
 		PHALCON_INIT_VAR(gretting);
-		ZVAL_STRING(gretting, "Hello!", 1);
+		ZVAL_STRING(greeting, "Hello!", 1);
 
 		PHALCON_MM_RESTORE();
 	}
 
-PHALCON_MM_GROW starts a memory frame in the memory manager, then PHALCON_INIT_VAR allocates memory for the variable gretting, before exit the method we call PHALCON_MM_RESTORE, this releases all the memory allocated from the last call to PHALCON_MM_GROW. By this way, we can be sure that we use all the allocated memory will be freed, avoiding memory leaks. Let's pretend that we used 10-15 variables, releasing manually the memory of them can be tedious. 
+PHALCON_MM_GROW starts a memory frame in the memory manager, then PHALCON_INIT_VAR allocates memory for the variable greeting, before exit the method we call PHALCON_MM_RESTORE, this releases all the memory allocated from the last call to PHALCON_MM_GROW. 
+
+By this way, we can be sure that  all the memory allocated will be freed, avoiding memory leaks. Let's pretend that we used 10-15 variables, releasing manually the memory of them can be tedious. 
 
 Object Instantiation
 --------------------
+
+Throwing Exceptions
+-------------------
+When you throw an exception using the PHALCON API, the current flow of execution will be stopped, returning to the last PHP code block when a Phalcon method where called.
+
+There two ways to throw exceptions, the first, when the exception object only receives a string as parameter:
+
+.. code-block:: c
+
+	//
+	PHALCON_THROW_EXCEPTION_STR(phalcon_exception_ce, "Hey this is an exception");
+
+
+Or building the exception manually and then throwing it:
+
+.. code-block:: c	
+	
+	PHALCON_INIT_VAR(exception_message);
+	PHALCON_CONCAT_SVS(exception_message, "Unable to insert into ", table, " without data");
+			
+	PHALCON_INIT_VAR(exception);
+	object_init_ex(exception, phalcon_db_exception_ce);
+
+	//The exception constructor must be manually called
+	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(exception, "__construct", exception_message, PH_CHECK);
+	phalcon_throw_exception(exception TSRMLS_CC);
+	return;
