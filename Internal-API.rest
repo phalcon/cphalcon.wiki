@@ -15,13 +15,15 @@ We, the creators of Phalcon, are mainly PHP programmers, we are lazy and do not 
 
 Phalcon API is based on the Zend API, but we have added more features to facilitate the work. Phalcon is a very large project, frameworks need to be developed and improved every day, the Phalcon API helps us write code in C more stable and familiar to PHP developers.
 
-Concepts
---------
+Common Structures
+-----------------
 Some concepts before you begin:
 
-Zvals
-^^^^^
-Most variables used in the framework are Zvals. Each value within a PHP application is a zval. The Zvals are polymorphic structures, ie a zval can have any value (string, long, double, array, etc.). 
+**Zvals**
+Most variables used in the framework are Zvals. Each value within a PHP application is a zval. The Zvals are polymorphic structures, ie a zval can have any value (string, long, double, array, etc.). Inspecting some code you will see that most variables are declared Zvals.
+
+**Zend Class Entries**
+Another common structure we used is the zend class entry. That structure help us to describe a class, its name, method, default properties, etc.
 
 Memory Management
 -----------------
@@ -53,13 +55,14 @@ Object Instantiation
 --------------------
 Instantiate objects of the framework classes is easy:
 
+.. code-block:: c
+
 	PHALCON_INIT_VAR(route);
 	object_init_ex(route, phalcon_mvc_router_route_ce);
 		
 	PHALCON_INIT_VAR(pattern);
 	ZVAL_STRING(pattern, "#^/([a-zA-Z0-9\\_]+)[/]{0,1}$#", 1);
-	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(route, "__construct", pattern,PH_CHECK);
-
+	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(route, "__construct", pattern, PH_CHECK);
 
 Throwing Exceptions
 -------------------
