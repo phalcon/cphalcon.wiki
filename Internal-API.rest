@@ -96,7 +96,7 @@ When declaring the variables is important to initialize them to NULL. By doing t
 
 Operations between Variables
 ----------------------------
-PHP is a dynamic language, we can do almost any operation between two variables, regardless of type. Sometimes we do not know exactly the type of data that have the variables, using the zend api we can do operations between them seamlessly:
+PHP is a dynamic language, we can do almost any operation between two variables, regardless of type. Sometimes we do not know exactly the type of data that have the variables, using the Zend API we can do operations between them seamlessly:
 
 .. code-block:: c
 
@@ -111,6 +111,10 @@ PHP is a dynamic language, we can do almost any operation between two variables,
 	//add_function will make the neccesary convertions to produce the addition
 	PHALCON_INIT_VAR(result);
 	add_function(result, first_var, second_var);
+
+Concatenation of Variables
+--------------------------
+
 
 Working with Arrays
 -------------------
@@ -134,7 +138,30 @@ Although the Zend API, and provides various functions for working with arrays, w
 	PHALCON_INIT_VAR(first_item);
 	phalcon_array_fetch_long(&first_item, fruits, 0, PH_NOISY_CC);
 
-Mixing both string and 
+Mixing both string and number indexes:
+
+.. code-block:: c
+
+	//Let's create the following array using the Phalcon API
+	//$fruits = array(1, null, false, "some string", 15.20, "my-index" => "another string");
+
+	PHALCON_INIT_VAR(fruits);
+	array_init(fruits);
+	add_next_index_long(fruits, 1);
+	add_next_index_null(fruits);
+	add_next_index_bool(fruits, 0);
+	add_next_index_stringl(fruits, SL("some string"), 1);
+	add_next_index_double(fruits, 15.2);
+	add_assoc_stringl_ex(fruits, SL("my-index")+1, SL("another string"), 1);
+
+	//Updating an existing index $fruits[2] = "other value";
+	phalcon_array_update_long_string(&fruits, 2, SL("other value"), PH_SEPARATE TSRMLS_CC);	
+
+	//Removing an existing index unset($fruits[1]);
+	phalcon_array_unset_long(fruits, 1);
+
+	//Removing an existing index unset($fruits["my-index"]);
+	phalcon_array_unset_string(fruits, SL("my-index")+1);
 
 Object Instantiation
 --------------------
@@ -149,16 +176,21 @@ Instantiate objects of the framework classes is easy:
 	ZVAL_STRING(pattern, "#^/([a-zA-Z0-9\\_]+)[/]{0,1}$#", 1);
 	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(route, "__construct", pattern, PH_CHECK);
 
+The above code is the same as doing in PHP:	
+
+.. code-block:: php
+
+	$route = new Phalcon\Mvc\Router\Route("#^/([a-zA-Z0-9\\_]+)[/]{0,1}$#");
+
 Throwing Exceptions
 -------------------
 When you throw an exception using the Phalcon API, the current flow of execution will be stopped, returning to the last PHP code block when a Phalcon method where called.
 
-There two ways to throw exceptions, the first, when the exception object only receives a string as parameter:
+There are two ways to throw exceptions, the first, when the exception object only receives a string as parameter:
 
 .. code-block:: c
 
 	PHALCON_THROW_EXCEPTION_STR(phalcon_exception_ce, "Hey this is an exception");
-
 
 Or building the exception manually and then throwing it:
 
