@@ -296,6 +296,16 @@ Now write the same code using the PHP userland:
 
 Although both codes perform the same task, the former is more powerful as it could open a PHP stream, a file in a URL or a local file.We can also write the same code using the PHP API, without losing functionality. However the above code is more familiar if we are primarily PHP developers.
 
+The same code in PHP:
+
+.. code-block:: c
+
+	$fp = fopen($file_path, "w");
+	if($fp){			
+		fputs($fp, "fopen example");
+		fclose($fp);
+	}
+
 Object Instantiation
 --------------------
 Instantiate objects of the framework classes is easy:
@@ -314,6 +324,22 @@ The above code is the same as doing in PHP:
 .. code-block:: php
 
 	$route = new Phalcon\Mvc\Router\Route("#^/([a-zA-Z0-9\\_]+)[/]{0,1}$#");
+
+Moreover, if the class is not Phalcon objects must then initialized as follows:	
+
+.. code-block:: php
+
+	zend_class_entry *reflection_ce;
+
+	//Obtain the ReflectionClass class entry, this will also call autoloaders
+	reflection_ce = zend_fetch_class(SL("ReflectionClass"), ZEND_FETCH_CLASS_AUTO TSRMLS_CC);
+
+	//Instantiate the Reflection object
+	PHALCON_INIT_VAR(reflection);
+	object_init_ex(reflection, reflection_ce);
+
+	//Pass a class name as constructor's parameter
+	PHALCON_CALL_METHOD_PARAMS_1_NORETURN(reflection, "__construct", class_name, PH_CHECK);
 
 Throwing Exceptions
 -------------------
