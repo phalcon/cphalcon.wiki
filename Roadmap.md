@@ -63,28 +63,28 @@ This is our roadmap, feel free to add other things you consider important or nec
      <td>0.4.2</td>
      <td>Completed</td>
      <td></td>
-     <td></td>
+     <td>2012-07-05</td>
  </tr>
  <tr>
      <td>Persistent storage of model meta-data (ORM)</td>
      <td>0.4.1</td>
      <td>Completed</td>
      <td></td>
-     <td></td>
+     <td>2012-07-05</td>
  </tr>
  <tr>
      <td>Caching of result-sets with Memcached (ORM)</td>
      <td>0.4.1</td> 
      <td>Completed</td>
      <td></td>
-     <td></td>
+     <td>2012-07-05</td>
  </tr>
  <tr>
      <td>Virtual foreign keys (ORM)</td>
      <td>0.4.0</td>
      <td>Completed</td>
      <td></td>
-     <td></td>
+     <td>2012-07-05</td>
  </tr>
  <tr>
      <td>Auth component to control active identities within applications</td>
@@ -98,14 +98,14 @@ This is our roadmap, feel free to add other things you consider important or nec
      <td>0.4.0</td>
      <td>Completed</td>
      <td></td>
-     <td></td>
+     <td>2012-07-01</td>
  </tr>
  <tr>
      <td>A router adapter based on regular expressions</td>
      <td>0.4.0</td>
      <td>Completed</td>
      <td></td>
-     <td></td>
+     <td>2012-07-01</td>
  </tr>
 
 </table>
