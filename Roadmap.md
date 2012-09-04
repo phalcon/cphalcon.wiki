@@ -10,7 +10,7 @@ This is our roadmap, feel free to add other things you consider important or nec
  </tr>
 
  <tr>
-     <td>Introduce Phalcon\Mail component</td>
+     <td>Introduce Mail component</td>
      <td>0.5.x</td>
      <td>Pending</td>
      <td></td>
