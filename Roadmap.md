@@ -8,6 +8,70 @@ This is our roadmap, feel free to add other things you consider important or nec
      <th>Notes</th>
      <th>Due Date</th>
  </tr>
+
+ <tr>
+     <td>Introduce Phalcon\Mail component</td>
+     <td>0.5.x</td>
+     <td>Pending</td>
+     <td></td>
+     <td></td>
+ </tr>
+ <tr>
+     <td>Define Classes in a Phalcon Namespace</td>
+     <td>0.5.0</td>
+     <td>Completed</td>
+     <td></td>
+     <td>2012-09-08</td>
+ </tr>
+ <tr>
+     <td>Introduce DI container</td>
+     <td>0.5.0</td>
+     <td>Completed</td>
+     <td></td>
+     <td>2012-09-08</td>
+ </tr>
+ <tr>
+     <td>Introduce Events Manager</td>
+     <td>0.5.0</td>
+     <td>Completed</td>
+     <td></td>
+     <td>2012-09-08</td>
+ </tr>
+ <tr>
+     <td>Introduce PHQL - Phalcon Query Language</td>
+     <td>0.5.0</td>
+     <td>Completed</td>
+     <td></td>
+     <td>2012-09-08</td>
+ </tr>
+ <tr>
+     <td>Switch DB access to PDO</td>
+     <td>0.5.0</td>
+     <td>Completed</td>
+     <td></td>
+     <td>2012-09-08</td>
+ </tr>
+ <tr>
+     <td>Read annotations from controllers to define routes</td>
+     <td>0.5.0</td>
+     <td>Pending</td>
+     <td></td>
+     <td></td>
+ </tr>
+ <tr>
+     <td>Support for PostgreSQL (DB)</td>
+     <td>0.4.2</td>
+     <td>Completed</td>
+     <td></td>
+     <td></td>
+ </tr>
+ <tr>
+     <td>Persistent storage of model meta-data (ORM)</td>
+     <td>0.4.1</td>
+     <td>Completed</td>
+     <td></td>
+     <td></td>
+ </tr>
  <tr>
      <td>Caching of result-sets with Memcached (ORM)</td>
      <td>0.4.1</td> 
@@ -24,7 +88,7 @@ This is our roadmap, feel free to add other things you consider important or nec
  </tr>
  <tr>
      <td>Auth component to control active identities within applications</td>
-     <td>0.4.x</td>
+     <td>0.4.0</td>
      <td>Pending</td>
      <td></td>
      <td></td>
@@ -43,32 +107,5 @@ This is our roadmap, feel free to add other things you consider important or nec
      <td></td>
      <td></td>
  </tr>
- <tr>
-     <td>Persistent storage of model meta-data (ORM)</td>
-     <td>0.4.1</td>
-     <td>Completed</td>
-     <td></td>
-     <td></td>
- </tr>
- <tr>
-     <td>Support for PostgreSQL (DB)</td>
-     <td>0.4.2</td>
-     <td>Completed</td>
-     <td></td>
-     <td></td>
- </tr>
- <tr>
-     <td>Define Classes in a Phalcon Namespace</td>
-     <td>0.5.x</td>
-     <td>Pending</td>
-     <td></td>
-     <td></td>
- </tr>
- <tr>
-     <td>Read annotations from controllers to define routes</td>
-     <td>0.5.x</td>
-     <td>Pending</td>
-     <td></td>
-     <td></td>
- </tr>
+
 </table>
