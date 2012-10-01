@@ -10,8 +10,15 @@ This is our roadmap, feel free to add other things you consider important or nec
  </tr>
 
  <tr>
+     <td>Support for MongoDb</td>
+     <td>0.6.x</td>
+     <td>Pending</td>
+     <td></td>
+     <td></td>
+ </tr>
+ <tr>
      <td>Introduce Mail component</td>
-     <td>0.5.x</td>
+     <td>0.6.x</td>
      <td>Pending</td>
      <td></td>
      <td></td>
