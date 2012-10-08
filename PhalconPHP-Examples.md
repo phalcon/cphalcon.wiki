@@ -1,6 +1,8 @@
 List of examples - blog posts - gists
 
 0.5.0
+* https://github.com/phalcon/invo - Invo - Sample application
+* https://github.com/phalcon/php-site - Phalcon - Alternative sample application site
 * https://gist.github.com/3658914 - Command line applications (usage/example)
 * https://github.com/phalcon/mvc/blob/master/micro/index.php - Micro Framework App
 * https://github.com/kenjikobe/cellar - RESTful services with micro framework - Wine cellar
