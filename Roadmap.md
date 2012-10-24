@@ -87,13 +87,6 @@ This is our roadmap, feel free to add other things you consider important or nec
      <td></td>
  </tr>
  <tr>
-     <td>Read annotations from controllers to define routes</td>
-     <td>0.5.0</td>
-     <td>Pending</td>
-     <td></td>
-     <td></td>
- </tr>
- <tr>
      <td>Support for PostgreSQL (DB)</td>
      <td>0.4.2</td>
      <td>Completed</td>
