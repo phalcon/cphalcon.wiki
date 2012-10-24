@@ -18,3 +18,5 @@ In the following cases a new feature request will be rejected:
 * It's technically impossible of implement
 
 To send a NFR you don't need to provide C-code or develop the feature, the NFR is just about explain the goal of the NFR. 
+
+The NFRs can be submitted in the internal group: https://groups.google.com/forum/#!forum/phalcon-internal
