@@ -14,4 +14,4 @@ Here are some useful links:
 * [Examples/Links] (https://github.com/phalcon/cphalcon/wiki/PhalconPHP-Examples)
 
 **Other**
-* [New Feature Requests] (https://github.com/phalcon/cphalcon/wiki/New-Feature-Request)
+* [New Feature Requests (NFR)] (https://github.com/phalcon/cphalcon/wiki/New-Feature-Request---NFR)
