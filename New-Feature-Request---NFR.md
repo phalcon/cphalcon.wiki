@@ -1,4 +1,4 @@
-A NFR is a short document explaining how a new feature request must work, how it can be implemented, how it can help, allowing the developers to understand and facilitate its implementation. A RFC contains:
+A NFR is a short document explaining how a new feature request must work, how it can be implemented, how it can help, allowing the developers to understand and facilitate its implementation. A NFR contains:
 * Suggested syntax
 * Suggested class names and methods
 * A short documentation
