@@ -1,5 +1,8 @@
 ## List of examples - blog posts - gists
 
+###0.6.0
+* https://github.com/niden/phalcon-angular-harryhogfootball - Harry Hog Football games and kicks
+
 ### 0.5.0
 * https://github.com/phalcon/invo - Invo - Sample application
 * https://github.com/phalcon/php-site - Phalcon - Alternative sample application site
@@ -14,3 +17,4 @@
 
 ###0.6.0
 * http://www.momsclubofcharlestown.org
+* http://hhf.niden.net
