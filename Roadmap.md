@@ -11,21 +11,21 @@ This is our roadmap, feel free to add other things you consider important or nec
 
  <tr>
      <td>Common view and model view in multimodel app (working together)</td>
-     <td>0.7.x</td>
+     <td>0.8.x</td>
      <td>Pending</td>
      <td></td>
      <td>143</td>
  </tr>
  <tr>
-     <td>Indepent column/properties in ORM (columnMap definition)</td>
+     <td>Independent column/properties in ORM (columnMap definition)</td>
      <td>0.7.x</td>
-     <td>In Progress</td>
+     <td>Completed</td>
      <td></td>
      <td>95</td>
  </tr>
  <tr>
      <td>Create Db Session save handler</td>
-     <td>0.7.x</td>
+     <td>0.8.x</td>
      <td>Pending</td>
      <td></td>
      <td>67</td>
@@ -33,13 +33,13 @@ This is our roadmap, feel free to add other things you consider important or nec
  <tr>
      <td>Create interfaces for all components \Di, \Mvc, \Session, etc.</td>
      <td>0.7.x</td>
-     <td>Pending</td>
+     <td>Completed</td>
      <td></td>
      <td>136, 102</td>
  </tr>
  <tr>
      <td>Introduce Mail component</td>
-     <td>0.7.x</td>
+     <td>0.8.x</td>
      <td>In Progress</td>
      <td></td>
      <td>72</td>
