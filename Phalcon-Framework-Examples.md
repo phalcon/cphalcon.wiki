@@ -1,6 +1,7 @@
 ## List of examples - blog posts - gists
 
 ###0.6.0
+* http://github.com/phalcon/website - Official Phalcon website
 * https://github.com/niden/phalcon-angular-harryhogfootball - Harry Hog Football games and kicks
 
 ### 0.5.0
