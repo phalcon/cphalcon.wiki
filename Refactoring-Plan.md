@@ -1,3 +1,9 @@
+## Outstanding
+* Eliminate eval_int variable
+* Eliminate intermediate variables reading objects members and array items
+* Eliminate PH_CHECK constant
+
+## Completed
 * Change SL("some")+1 by SS("some")
 * Rename old labels to ph_cycle_*, ph_start_*, ph_incr_*
 * Use PHALCON_INIT_NVAR when the variable will be re-written and PHALCON_INIT_VAR when the variable it's used only once
