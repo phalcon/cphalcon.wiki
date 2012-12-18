@@ -14,3 +14,6 @@
 
 ### 0.4.4
 * http://www.niden.net/2012/07/building-web-app-with-phalconphp-and.html - Building an application with PhalconPHP and AngularJS
+
+
+For sites currently running Phalcon, see the [Powered by Phalcon](https://github.com/phalcon/cphalcon/wiki/Powered-by-Phalcon) page.
