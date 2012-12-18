@@ -12,6 +12,7 @@ Here are some useful links:
 * [Latest Documentation](http://docs.phalconphp.com/en/latest/index.html)
 * [Internal API Documentation](http://internals.phalconphp.com/en/latest/index.html)
 * [Examples/Links] (https://github.com/phalcon/cphalcon/wiki/Phalcon-Framework-Examples)
+* [Sites Powered by Phalcon](https://github.com/phalcon/cphalcon/wiki/Powered-by-Phalcon)
 
 **Other**
 * [New Feature Requests (NFR)] (https://github.com/phalcon/cphalcon/wiki/New-Feature-Request---NFR)
