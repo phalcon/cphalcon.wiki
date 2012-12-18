@@ -1,6 +1,7 @@
 ## Sites running on Phalcon
 
 ###0.7.0
+* http://beta.host.fm
 * http://www.momsclubofcharlestown.org
 * http://hhf.niden.net
 
