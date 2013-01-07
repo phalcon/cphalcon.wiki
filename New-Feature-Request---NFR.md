@@ -12,7 +12,8 @@ In the following cases a new feature request will be rejected:
 *  The NFR affects applications developed in current/older versions (>0.5.0) of the framework
 *  The OP doesn't provide feedback/input when requested
 *  It's technically impossible of implement
+*  It's a functionality that only will be used on development/testing stages
 
 To send a NFR you don't need to provide C-code or develop the feature, the NFR is just about explain the goal of the NFR. 
 
-All NFRs should be posted in the [Phalcon Internals Group](https://groups.google.com/forum/#!forum/phalcon-internal)
+All NFRs should be posted as a new issue on Github
