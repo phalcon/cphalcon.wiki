@@ -9,7 +9,7 @@ In the following cases a new feature request will be rejected:
 *  The features doesn't provide any value to the framework
 *  The NFR is not clear, bad documented
 *  The NFR doesn't follow the current guidelines/philosophy of the framework
-*  The NFR affects applications developed in current/older versions (>0.5.0) of the framework
+*  The NFR affects/breaks applications developed in current/older versions (>0.5.0) of the framework
 *  The OP doesn't provide feedback/input when requested
 *  It's technically impossible of implement
 *  It's a functionality that only will be used on development/testing stages
