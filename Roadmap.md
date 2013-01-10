@@ -8,11 +8,24 @@ This is our roadmap, feel free to add other things you consider important or nec
      <th>Due Date</th>
      <th>Issue #</th>
  </tr>
-
+ <tr>
+     <td>Introduce Mail component</td>
+     <td>1.0.0</td>
+     <td>In Progress</td>
+     <td></td>
+     <td>72</td>
+ </tr>
+ <tr>
+     <td>Create Db Session save handler</td>
+     <td>0.8.x</td>
+     <td>Done (Incubator)</td>
+     <td></td>
+     <td>67</td>
+ </tr>
  <tr>
      <td>Common view and model view in multimodel app (working together)</td>
      <td>0.8.x</td>
-     <td>Pending</td>
+     <td>Done</td>
      <td></td>
      <td>143</td>
  </tr>
@@ -24,25 +37,11 @@ This is our roadmap, feel free to add other things you consider important or nec
      <td>95</td>
  </tr>
  <tr>
-     <td>Create Db Session save handler</td>
-     <td>0.8.x</td>
-     <td>Pending</td>
-     <td></td>
-     <td>67</td>
- </tr>
- <tr>
      <td>Create interfaces for all components \Di, \Mvc, \Session, etc.</td>
      <td>0.7.x</td>
      <td>Completed</td>
      <td></td>
      <td>136, 102</td>
- </tr>
- <tr>
-     <td>Introduce Mail component</td>
-     <td>0.8.x</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>72</td>
  </tr>
  <tr>
      <td>Support for MongoDb</td>
@@ -112,13 +111,6 @@ This is our roadmap, feel free to add other things you consider important or nec
      <td>0.4.0</td>
      <td>Completed</td>
      <td>2012-07-05</td>
-     <td></td>
- </tr>
- <tr>
-     <td>Auth component to control active identities within applications</td>
-     <td>0.4.0</td>
-     <td>Pending</td>
-     <td></td>
      <td></td>
  </tr>
  <tr>
