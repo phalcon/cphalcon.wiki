@@ -5,6 +5,7 @@ Here are some useful links:
 * [Main site](http://www.phalconphp.com)
 * [Roadmap](https://github.com/phalcon/cphalcon/wiki/Roadmap)
 * [Download area](http://www.phalconphp.com/download)
+* [Discussion Forum] (http://forum.phalconphp.com)
 * [Google Groups](https://groups.google.com/forum/#!forum/phalcon)
 * [Stack Overflow #phalcon](http://stackoverflow.com/questions/tagged/phalcon)
 
