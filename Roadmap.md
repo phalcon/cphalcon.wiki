@@ -1,4 +1,6 @@
-This is our roadmap, feel free to add other things you consider important or necessary or help with existing ones:
+This is our roadmap, feel free to add other things you consider important or necessary or help with existing ones.
+
+This is a general list, a more specific items to develop are the ones marked as [NFR] in the Issues list.
 
 <table>
  <tr>
