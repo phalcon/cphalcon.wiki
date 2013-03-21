@@ -11,13 +11,13 @@ This is our roadmap, feel free to add other things you consider important or nec
  <tr>
      <td>Forms Builder/Validator component</td>
      <td>1.0.0</td>
-     <td>Pending</td>
+     <td>Completed</td>
      <td></td>
      <td>246</td>
  </tr>
  <tr>
      <td>Introduce Mail component</td>
-     <td>1.0.0</td>
+     <td>1.2.0</td>
      <td>In Progress</td>
      <td></td>
      <td>72</td>
