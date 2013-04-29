@@ -7,7 +7,7 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://hhf.niden.net
 * http://phalconeye.com/
 * http://www.momsclubofcharlestown.org
-* http://wepax.com.co
+* http://wepax.com.co/hilly
 * http://phalconphp.com
 * http://forum.phalconphp.com
 * http://bhteck.com
