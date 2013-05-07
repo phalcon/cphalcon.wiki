@@ -4,7 +4,8 @@ Share with the community your work using Phalcon. Feel free to update this page 
 
 ###1.x
 * http://adverts.eu1.frbit.net/
-* http://beta.host.fm* http://bhteck.com
+* http://beta.host.fm
+* http://bhteck.com
 * http://hhf.niden.net
 * http://kolibri.io
 * http://phalconeye.com/
