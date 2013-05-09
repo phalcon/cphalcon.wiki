@@ -1,13 +1,14 @@
-A NFR is a short document explaining how a new feature request must work, how it can be implemented, how it can help, allowing the developers to understand and facilitate its implementation. A NFR contains:
+A NFR is a short document explaining how a new feature request must work, how it can be implemented, how it can help, allowing the core developers to understand and facilitate its implementation. A NFR contains:
 * Suggested syntax
 * Suggested class names and methods
 * A short documentation
 * If the feature is already implemented in other frameworks, a short explanation of how that was implemented and its advantages
 
-In the following cases a new feature request will be rejected:
+In the following cases a new feature request will rejected:
+
 *  The feature makes the framework slow
-*  The features doesn't provide any value to the framework
-*  The NFR is not clear, bad documented
+*  The feature doesn't provide any value to the framework
+*  The NFR is not clear, bad documented, bad explained, etc.
 *  The NFR doesn't follow the current guidelines/philosophy of the framework
 *  The NFR affects/breaks applications developed in current/older versions (>0.5.0) of the framework
 *  The OP doesn't provide feedback/input when requested
