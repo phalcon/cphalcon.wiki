@@ -10,6 +10,100 @@ This is a general list, a more detailed list of requirements to develop are the 
      <th>Due Date</th>
      <th>Issue #</th>
  </tr>
+
+<tr>
+     <td>Select only specific fields in ODM find()</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>655</td>
+</tr>
+<tr>
+     <td>Separate variable spaces in view</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>649</td>
+</tr>
+<tr>
+     <td>Implement versioning in Assets Manager</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>609</td>
+</tr>
+<tr>
+     <td>Add Filter(), getData() and clear() for Phalcon\Forms\Form</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>602</td>
+</tr>
+<tr>
+     <td>Modules to ACL New Feature Request</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>582</td>
+</tr>
+<tr>
+     <td>Implement method \Phalcon\Forms\Element::setMessage()</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>576</td>
+</tr>
+<tr>
+     <td>Asset Manager - minify</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>549</td>
+</tr>
+<tr>
+     <td>Phalcon\Http\Response can support send_file and getheader optimization?</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>545</td>
+</tr>
+<tr>
+     <td>Subqueries in PHQL</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>496</td>
+</tr>
+<tr>
+     <td>Implement ViewModels</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>476</td>
+</tr>
+<tr>
+     <td>Functional testing in modular application is not possible</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>469</td>
+</tr>
+<tr>
+     <td>Support for embedding blocks into other blocks in Volt</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>329</td>
+</tr>
+<tr>
+     <td>Volt support "with"</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>282</td>
+</tr>
+<tr>
+     <td>About has and belongs to many</td>
+     <td>1.2.0</td>
+     <td></td>
+     <td>225</td>
+</tr>
+
+
+
+
+
+
+
+
+
  <tr>
      <td>Forms Builder/Validator component</td>
      <td>1.0.0</td>
@@ -20,7 +114,7 @@ This is a general list, a more detailed list of requirements to develop are the 
  <tr>
      <td>Introduce Mail component</td>
      <td>1.2.0</td>
-     <td>In Progress</td>
+     <td>Not Implemented</td>
      <td></td>
      <td>72</td>
  </tr>
@@ -137,4 +231,3 @@ This is a general list, a more detailed list of requirements to develop are the 
      <td></td>
  </tr>
 </table>
-
