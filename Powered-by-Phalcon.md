@@ -13,4 +13,6 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://forum.phalconphp.com
 * http://phalconphp.com
 * http://momsclubofcharlestown.org
+* http://kolesa.kz
+* http://krisha.kz
 * http://wepax.com.co/hilly
