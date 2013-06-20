@@ -10,6 +10,7 @@
 * https://github.com/phalcon/mvc/blob/master/micro/index.php - Micro Framework App
 * https://github.com/niden/phalcon-angular-harryhogfootball - Harry Hog Football games and kicks
 * http://www.niden.net/2012/07/building-web-app-with-phalconphp-and.html - Building an application with PhalconPHP and AngularJS
+* https://github.com/chaban/city_site - Sample City Website
 
 ### 0.5.0
 * https://gist.github.com/3658914 - Command line applications (usage/example)
