@@ -47,16 +47,16 @@ This is a general list, a more detailed list of requirements to develop are the 
  </tr>
  <tr>
      <td>Implement versioning in Assets Manager</td>
-     <td>1.2.0</td>
+     <td>1.3.0</td>
      <td>In Progress</td>
      <td></td>
-     <td>609</td>
+     <td>639</td>
  </tr>
  <tr>
      <td>Add Filter(), getData() and clear() for Phalcon\Forms\Form</td>
      <td>1.2.0</td>
-     <td>In Progress</td>
-     <td></td>
+     <td>Completed</td>
+     <td>2013-07-09</td>
      <td>602</td>
  </tr>
  <tr>
