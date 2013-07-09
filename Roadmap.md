@@ -11,6 +11,34 @@ This is a general list, a more detailed list of requirements to develop are the 
      <th>Issue #</th>
  </tr>
  <tr>
+     <td>Subqueries in PHQL</td>
+     <td>1.3.0</td>
+     <td>In Progress</td>
+     <td></td>
+     <td>496</td>
+ </tr>
+ <tr>
+     <td>Implement ViewModels</td>
+     <td>1.3.0</td>
+     <td>In Progress</td>
+     <td></td>
+     <td>476</td>
+ </tr>
+ <tr>
+     <td>Functional testing in modular application is not possible</td>
+     <td>1.3.0</td>
+     <td>In Progress</td>
+     <td></td>
+     <td>469</td>
+ </tr>
+ <tr>
+     <td>Support for embedding blocks into other blocks in Volt</td>
+     <td>1.3.0</td>
+     <td>In Progress</td>
+     <td></td>
+     <td>329</td>
+ </tr>
+ <tr>
      <td>Select only specific fields in ODM find()</td>
      <td>1.2.0</td>
      <td>In Progress</td>
@@ -67,44 +95,16 @@ This is a general list, a more detailed list of requirements to develop are the 
      <td>545</td>
  </tr>
  <tr>
-     <td>Subqueries in PHQL</td>
-     <td>1.2.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>496</td>
- </tr>
- <tr>
-     <td>Implement ViewModels</td>
-     <td>1.2.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>476</td>
- </tr>
- <tr>
-     <td>Functional testing in modular application is not possible</td>
-     <td>1.2.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>469</td>
- </tr>
- <tr>
-     <td>Support for embedding blocks into other blocks in Volt</td>
-     <td>1.2.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>329</td>
- </tr>
- <tr>
      <td>Volt support "with"</td>
      <td>1.2.0</td>
-     <td>In Progress</td>
+     <td>Completed</td>
      <td></td>
      <td>282</td>
  </tr>
  <tr>
      <td>About has and belongs to many</td>
      <td>1.2.0</td>
-     <td>In Progress</td>
+     <td>Completed</td>
      <td></td>
      <td>225</td>
  </tr>
