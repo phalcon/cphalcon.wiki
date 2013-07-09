@@ -46,20 +46,6 @@ This is a general list, a more detailed list of requirements to develop are the 
      <td>329</td>
  </tr>
  <tr>
-     <td>Select only specific fields in ODM find()</td>
-     <td>1.2.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>655</td>
- </tr>
- <tr>
-     <td>Separate variable spaces in view</td>
-     <td>1.2.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>649</td>
- </tr>
- <tr>
      <td>Implement versioning in Assets Manager</td>
      <td>1.2.0</td>
      <td>In Progress</td>
@@ -72,6 +58,20 @@ This is a general list, a more detailed list of requirements to develop are the 
      <td>In Progress</td>
      <td></td>
      <td>602</td>
+ </tr>
+ <tr>
+     <td>Select only specific fields in ODM find()</td>
+     <td>1.2.0</td>
+     <td>Completed</td>
+     <td></td>
+     <td>655</td>
+ </tr>
+ <tr>
+     <td>Separate variable spaces in view</td>
+     <td>1.2.0</td>
+     <td>Completed</td>
+     <td></td>
+     <td>649</td>
  </tr>
  <tr>
      <td>Implement method \Phalcon\Forms\Element::setMessage()</td>
