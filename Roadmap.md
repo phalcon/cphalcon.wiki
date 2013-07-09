@@ -32,6 +32,13 @@ This is a general list, a more detailed list of requirements to develop are the 
      <td>469</td>
  </tr>
  <tr>
+     <td>Modules to ACL New Feature Request</td>
+     <td>1.3.0</td>
+     <td>In Progress</td>
+     <td></td>
+     <td>582</td>
+ </tr>
+ <tr>
      <td>Support for embedding blocks into other blocks in Volt</td>
      <td>1.3.0</td>
      <td>In Progress</td>
@@ -67,30 +74,23 @@ This is a general list, a more detailed list of requirements to develop are the 
      <td>602</td>
  </tr>
  <tr>
-     <td>Modules to ACL New Feature Request</td>
-     <td>1.2.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>582</td>
- </tr>
- <tr>
      <td>Implement method \Phalcon\Forms\Element::setMessage()</td>
      <td>1.2.0</td>
-     <td>In Progress</td>
+     <td>Completed</td>
      <td></td>
      <td>576</td>
  </tr>
  <tr>
      <td>Asset Manager - minify</td>
      <td>1.2.0</td>
-     <td>In Progress</td>
+     <td>Completed</td>
      <td></td>
      <td>549</td>
  </tr>
  <tr>
      <td>Phalcon\Http\Response can support send_file and getheader optimization?</td>
      <td>1.2.0</td>
-     <td>In Progress</td>
+     <td>Completed</td>
      <td></td>
      <td>545</td>
  </tr>
