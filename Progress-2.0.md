@@ -121,6 +121,16 @@ Components migrated and their respective progress:
 		<td>90%</td>
 		<td>0%</td>
 	</tr>
+<tr>
+		<td>Mvc\View</td>
+		<td>0%</td>
+		<td>0%</td>
+	</tr>
+<tr>
+		<td>Volt</td>
+		<td>0%</td>
+		<td>0%</td>
+	</tr>
 	<tr>
 		<td>Paginator</td>
 		<td>0%</td>
