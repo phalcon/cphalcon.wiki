@@ -7,6 +7,7 @@ Here are some useful links:
 * [Download area](http://www.phalconphp.com/download)
 * [Discussion Forum] (http://forum.phalconphp.com)
 * [Stack Overflow #phalcon](http://stackoverflow.com/questions/tagged/phalcon)
+* [Phalcon 2.0 Progress] (https://github.com/phalcon/cphalcon/wiki/Progress-2.0)
 
 **Documentation**
 * [Latest Documentation](http://docs.phalconphp.com/en/latest/index.html)
@@ -15,4 +16,5 @@ Here are some useful links:
 * [Sites Powered by Phalcon](https://github.com/phalcon/cphalcon/wiki/Powered-by-Phalcon)
 
 **Other**
-* [New Feature Requests (NFR)] (https://github.com/phalcon/cphalcon/wiki/New-Feature-Request---NFR)
+* [New Feature Requests (NFR) guide] (https://github.com/phalcon/cphalcon/wiki/New-Feature-Request---NFR)
+* [New Pull Request (PR) guide] (https://github.com/phalcon/cphalcon/wiki/Pull-Request-(PR))
