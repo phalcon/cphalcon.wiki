@@ -19,35 +19,21 @@ This is a general list, a more detailed list of requirements to develop are the 
  </tr>
  <tr>
      <td>Implement ViewModels</td>
-     <td>1.3.0</td>
+     <td>2.0.0</td>
      <td>In Progress</td>
      <td></td>
      <td>476</td>
  </tr>
  <tr>
-     <td>Functional testing in modular application is not possible</td>
-     <td>1.3.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>469</td>
- </tr>
- <tr>
-     <td>Modules to ACL New Feature Request</td>
-     <td>1.3.0</td>
-     <td>In Progress</td>
-     <td></td>
-     <td>582</td>
- </tr>
- <tr>
      <td>Support for embedding blocks into other blocks in Volt</td>
-     <td>1.3.0</td>
+     <td>2.0.0</td>
      <td>In Progress</td>
      <td></td>
      <td>329</td>
  </tr>
  <tr>
      <td>Implement versioning in Assets Manager</td>
-     <td>1.3.0</td>
+     <td>2.0.0</td>
      <td>In Progress</td>
      <td></td>
      <td>639</td>
