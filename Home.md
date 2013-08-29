@@ -17,4 +17,4 @@ Here are some useful links:
 
 **Other**
 * [New Feature Requests (NFR) guide] (https://github.com/phalcon/cphalcon/wiki/New-Feature-Request---NFR)
-* [New Pull Request (PR) guide] (https://github.com/phalcon/cphalcon/wiki/Pull-Request-(PR))
+* [New Pull Request (PR) guide] (https://github.com/phalcon/cphalcon/wiki/Pull-Request-PR)
