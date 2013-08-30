@@ -148,7 +148,7 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Session</td>
-		<td>0%</td>
+		<td>30%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
