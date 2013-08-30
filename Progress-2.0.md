@@ -8,7 +8,7 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Acl</td>
-		<td>80%</td>
+		<td>90%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -18,7 +18,7 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Annotations</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -43,12 +43,12 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Db</td>
-		<td>0%</td>
+		<td>10%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>DI</td>
-		<td>0%</td>
+		<td>50%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -63,22 +63,22 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Filter</td>
-		<td>0%</td>
+		<td>10%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Flash</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Forms</td>
-		<td>0%</td>
+		<td>5%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>HTTP</td>
-		<td>0%</td>
+		<td>10%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -163,7 +163,7 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Validation</td>
-		<td>0%</td>
+		<td>20%</td>
 		<td>0%</td>
 	</tr>
 </table>
