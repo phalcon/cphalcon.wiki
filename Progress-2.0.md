@@ -8,7 +8,7 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Acl</td>
-		<td>90%</td>
+		<td>100%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -54,21 +54,21 @@ Components migrated and their respective progress:
 	<tr>
 		<td>Escaper</td>
 		<td>0%</td>
-		<td>0%</td>
+		<td>30%</td>
 	</tr>
 	<tr>
 		<td>Events</td>
 		<td>0%</td>
-		<td>0%</td>
+		<td>60%</td>
 	</tr>
 	<tr>
 		<td>Filter</td>
-		<td>10%</td>
+		<td>40%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Flash</td>
-		<td>80%</td>
+		<td>100%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
