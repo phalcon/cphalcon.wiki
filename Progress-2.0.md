@@ -1,4 +1,4 @@
-Components migrated and their respective progress:
+Components migrated and their respective porting/testing progress:
 
 <table>
 	<tr>
