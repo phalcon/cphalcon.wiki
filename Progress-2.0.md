@@ -1,4 +1,4 @@
-Components migrated and their respective porting/testing progress:
+Components migrated in Phalcon 2.0 and their respective porting/testing progress:
 
 <table>
 	<tr>
