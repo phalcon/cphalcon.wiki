@@ -13,7 +13,7 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Assets</td>
-		<td>0%</td>
+		<td>50%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -23,43 +23,43 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Cache</td>
-		<td>0%</td>
-		<td>0%</td>
-	</tr>
-	<tr>
-		<td>CLI</td>
-		<td>0%</td>
-		<td>0%</td>
-	</tr>
-	<tr>
-		<td>Config</td>
-		<td>0%</td>
-		<td>0%</td>
-	</tr>
-	<tr>
-		<td>Crypt</td>
-		<td>0%</td>
-		<td>0%</td>
-	</tr>
-	<tr>
-		<td>Db</td>
-		<td>10%</td>
-		<td>0%</td>
-	</tr>
-	<tr>
-		<td>DI</td>
 		<td>50%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
-		<td>Escaper</td>
+		<td>CLI</td>
+		<td>100%</td>
 		<td>0%</td>
+	</tr>
+	<tr>
+		<td>Config</td>
+		<td>20%</td>
+		<td>0%</td>
+	</tr>
+	<tr>
+		<td>Crypt</td>
 		<td>30%</td>
+		<td>0%</td>
+	</tr>
+	<tr>
+		<td>Db</td>
+		<td>40%</td>
+		<td>0%</td>
+	</tr>
+	<tr>
+		<td>DI</td>
+		<td>100%</td>
+		<td>0%</td>
+	</tr>
+	<tr>
+		<td>Escaper</td>
+		<td>40%</td>
+		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Events</td>
-		<td>0%</td>
 		<td>60%</td>
+		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Filter</td>
@@ -73,12 +73,12 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Forms</td>
-		<td>5%</td>
+		<td>40%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>HTTP</td>
-		<td>10%</td>
+		<td>35%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -93,27 +93,27 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Logger</td>
-		<td>0%</td>
+		<td>30%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Mvc\ORM</td>
-		<td>0%</td>
+		<td>20%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Mvc\ODM</td>
-		<td>0%</td>
+		<td>30%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Mvc\Application</td>
-		<td>0%</td>
+		<td>20%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Mvc\Dispatcher</td>
-		<td>0%</td>
+		<td>70%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -123,7 +123,7 @@ Components migrated and their respective progress:
 	</tr>
 <tr>
 		<td>Mvc\View</td>
-		<td>0%</td>
+		<td>15%</td>
 		<td>0%</td>
 	</tr>
 <tr>
@@ -133,12 +133,12 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Paginator</td>
-		<td>0%</td>
+		<td>10%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Security</td>
-		<td>0%</td>
+		<td>10%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -153,17 +153,17 @@ Components migrated and their respective progress:
 	</tr>
 	<tr>
 		<td>Tag</td>
-		<td>0%</td>
+		<td>10%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Translate</td>
-		<td>0%</td>
+		<td>20%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
 		<td>Validation</td>
-		<td>20%</td>
+		<td>40%</td>
 		<td>0%</td>
 	</tr>
 </table>
