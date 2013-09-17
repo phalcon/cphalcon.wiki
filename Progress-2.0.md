@@ -106,6 +106,11 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 		<td>30%</td>
 		<td>0%</td>
 	</tr>
+<tr>
+		<td>Mvc\Micro</td>
+		<td>10%</td>
+		<td>0%</td>
+	</tr>
 	<tr>
 		<td>Mvc\Application</td>
 		<td>90%</td>
