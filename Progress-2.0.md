@@ -29,7 +29,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>CLI</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>100%</td>
 	</tr>
 	<tr>
 		<td>Config</td>
