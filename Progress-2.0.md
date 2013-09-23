@@ -124,7 +124,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Mvc\Router</td>
 		<td>90%</td>
-		<td>0%</td>
+		<td>50%</td>
 	</tr>
 <tr>
 		<td>Mvc\View</td>
