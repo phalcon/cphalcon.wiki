@@ -43,7 +43,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Db</td>
-		<td>40%</td>
+		<td>60%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -78,7 +78,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>HTTP</td>
-		<td>35%</td>
+		<td>50%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
@@ -126,6 +126,12 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 		<td>90%</td>
 		<td>50%</td>
 	</tr>
+	<tr>
+		<td>Mvc\Url</td>
+		<td>90%</td>
+		<td>0%</td>
+	</tr>
+
 <tr>
 		<td>Mvc\View</td>
 		<td>80%</td>
