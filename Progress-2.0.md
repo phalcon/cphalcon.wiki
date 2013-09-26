@@ -93,7 +93,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Logger</td>
-		<td>30%</td>
+		<td>60%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
