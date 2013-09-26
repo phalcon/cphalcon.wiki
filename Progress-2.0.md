@@ -88,7 +88,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Loader</td>
-		<td>0%</td>
+		<td>15%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
