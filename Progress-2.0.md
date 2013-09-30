@@ -98,7 +98,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Mvc\ORM</td>
-		<td>20%</td>
+		<td>55%</td>
 		<td>0%</td>
 	</tr>
 	<tr>
