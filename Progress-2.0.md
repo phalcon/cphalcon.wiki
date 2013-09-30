@@ -5,21 +5,25 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 		<th>Component</th>
 		<th>% Ported</th>
 		<th>% Tested</th>
+<th>Notes</th>
 	</tr>
 	<tr>
 		<td>Acl</td>
-		<td>100%</td>
+		<td>90%</td>
 		<td>0%</td>
+<td>Problems with role inheritance</td>
 	</tr>
 	<tr>
 		<td>Assets</td>
 		<td>50%</td>
 		<td>0%</td>
+<td>Implement bindings for Jsmin/Cssmin</td>
 	</tr>
 	<tr>
 		<td>Annotations</td>
 		<td>80%</td>
 		<td>0%</td>
+<td>Implement bindings for C parser</td>
 	</tr>
 	<tr>
 		<td>Cache</td>
@@ -45,6 +49,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 		<td>Db</td>
 		<td>60%</td>
 		<td>0%</td>
+<td>Problems accessing internal PDO structures/<td>
 	</tr>
 	<tr>
 		<td>DI</td>
@@ -55,6 +60,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 		<td>Escaper</td>
 		<td>40%</td>
 		<td>0%</td>
+<td>Implement bindings for C filters</td>
 	</tr>
 	<tr>
 		<td>Events</td>
@@ -130,6 +136,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 		<td>Mvc\Url</td>
 		<td>90%</td>
 		<td>0%</td>
+<td>Implement replace_paths in Zephir</td>
 	</tr>
 
 <tr>
@@ -141,6 +148,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 		<td>Volt</td>
 		<td>0%</td>
 		<td>0%</td>
+<td>Implement bindings for C parser</td>
 	</tr>
 	<tr>
 		<td>Paginator</td>
