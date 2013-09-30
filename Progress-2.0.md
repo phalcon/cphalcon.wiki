@@ -5,7 +5,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 		<th>Component</th>
 		<th>% Ported</th>
 		<th>% Tested</th>
-		<th>Notes</th>
+		<th>Notes/Issues</th>
 	</tr>
 	<tr>
 		<td>Acl</td>
