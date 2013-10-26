@@ -12,7 +12,7 @@ $nationDropDown = new Select('nation_id', Nations::find(array(
             'using'     => array('nation_id', 'nation_name')
         ));
 ```
-The second dropdown, we won't specify anything, since it is dependant on the first dropdown. Javascript will automatically populate this dropdown with the correct values.
+The second dropdown, we won't specify anything, since it is dependent on the first dropdown. Javascript will automatically populate this dropdown with the correct values.
 ```
 $statesSelect = new Select('states_id', array(null=>'None Specified'));
 ```
@@ -25,7 +25,7 @@ Since I like to keep my javascript separate from the rest of the view I typicall
         var getResultsUrl = "{{ grabResults }}";
     </script>
 ```
-The first javascript call allows us to grab the controller URL that will do the processing of the ajax request for the dependant dropdown.
+The first javascript call allows us to grab the controller URL that will do the processing of the ajax request for the dependent dropdown.
 
 ```
 {{ javascript_include("js/referrals.js") }}
@@ -54,10 +54,10 @@ The first javascript call allows us to grab the controller URL that will do the 
     });
 ```
 This javascript file contains all the magic behind the first dropdown. The logic behind it is:
-Once the user selects a value from the dependant dropdown, we grab the user value, and make an ajax request with the user id.
+Once the user selects a value from the dependent dropdown, we grab the user value, and make an ajax request with the user id.
 That request will be to the controller we setup later.
 If the request is successful, we get a response back.
-We remove all of the options in the dependant dropdown except the first one.
+We remove all of the options in the dependent dropdown except the first one.
 We parse the response as JSON.
 After we parse the JSON, we append the result into the select field.
 
