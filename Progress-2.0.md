@@ -27,7 +27,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Cache</td>
-		<td>50%</td>
+		<td>95%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -45,7 +45,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Crypt</td>
-		<td>30%</td>
+		<td>20%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -93,7 +93,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>HTTP</td>
-		<td>50%</td>
+		<td>80%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -201,7 +201,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Translate</td>
-		<td>20%</td>
+		<td>100%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
