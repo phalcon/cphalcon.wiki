@@ -69,13 +69,13 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Events</td>
-		<td>60%</td>
+		<td>90%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Filter</td>
-		<td>40%</td>
+		<td>100%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -93,7 +93,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>HTTP</td>
-		<td>80%</td>
+		<td>90%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -105,7 +105,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Loader</td>
-		<td>15%</td>
+		<td>100%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -117,19 +117,19 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Mvc\ORM</td>
-		<td>70%</td>
+		<td>90%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\ODM</td>
-		<td>30%</td>
+		<td>90%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Micro</td>
-		<td>10%</td>
+		<td>90%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -165,19 +165,19 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Volt</td>
-		<td>0%</td>
+		<td>30%</td>
 		<td>0%</td>
 		<td>Implement bindings for C parser</td>
 	</tr>
 	<tr>
 		<td>Paginator</td>
-		<td>10%</td>
+		<td>100%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Security</td>
-		<td>10%</td>
+		<td>100%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -189,13 +189,13 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Session</td>
-		<td>30%</td>
+		<td>100%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Tag</td>
-		<td>10%</td>
+		<td>20%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -207,7 +207,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Validation</td>
-		<td>40%</td>
+		<td>80%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
