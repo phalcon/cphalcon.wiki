@@ -99,7 +99,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Image</td>
-		<td>0%</td>
+		<td>90%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -183,7 +183,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Queue</td>
-		<td>0%</td>
+		<td>95%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
