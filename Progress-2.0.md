@@ -21,9 +21,9 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Annotations</td>
-		<td>80%</td>
+		<td>90%</td>
 		<td>0%</td>
-		<td>Implement bindings for C parser</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>Cache</td>
@@ -147,8 +147,8 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Mvc\Router</td>
-		<td>95%</td>
-		<td>50%</td>
+		<td>100%</td>
+		<td>100%</td>
 		<td></td>
 	</tr>
 	<tr>
