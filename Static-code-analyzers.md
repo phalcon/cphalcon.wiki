@@ -1,6 +1,5 @@
-# Static Code Analysis
-
 ## scan-build
+scan-build is a command line utility that enables a user to run the static analyzer over their codebase as part of performing a regular build (from the command line).
 
 ```bash
 cd ext
@@ -11,6 +10,7 @@ scan-build -o report make
 ```
 
 ## cppcheck
+During a project build, as source files are compiled they are also analyzed in tandem by the static analyzer.
 
 ```bash
 cd ext
