@@ -8,6 +8,7 @@ Here are some useful links:
 * [Discussion Forum] (http://forum.phalconphp.com)
 * [Stack Overflow #phalcon](http://stackoverflow.com/questions/tagged/phalcon)
 * [Phalcon 2.0 Progress] (https://github.com/phalcon/cphalcon/wiki/Progress-2.0)
+* [Running Static Code Analyzers] (https://github.com/phalcon/cphalcon/wiki/static-code-analyzers)
 
 **Documentation**
 * [Latest Documentation](http://docs.phalconphp.com/en/latest/index.html)
