@@ -213,7 +213,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 		<tr>
 		<td>**Total**</td>
-		<td>**51%**</td>
+		<td>**72%**</td>
 		<td>**10%**</td>
 	</tr>
 </table>
