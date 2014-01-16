@@ -165,9 +165,9 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Volt</td>
-		<td>30%</td>
+		<td>90%</td>
 		<td>0%</td>
-		<td>Implement bindings for C parser</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>Paginator</td>
