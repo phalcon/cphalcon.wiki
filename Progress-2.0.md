@@ -195,7 +195,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Tag</td>
-		<td>20%</td>
+		<td>90%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
@@ -207,7 +207,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Validation</td>
-		<td>80%</td>
+		<td>90%</td>
 		<td>0%</td>
 		<td></td>
 	</tr>
