@@ -5,7 +5,9 @@ Share with the community your work using Phalcon. Feel free to update this page 
 ###1.x
 * http://adverts.eu1.frbit.net (https://github.com/chaban/city_site)
 * http://beta.host.fm
+* http://bezbykow.pl
 * http://bhteck.com
+* http://delete.im
 * http://guitarama.ru
 * http://hhf.niden.net
 * http://kolibri.io (https://bitbucket.org/philippgerard/kolibri)
@@ -20,4 +22,3 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://u.dolap.co (https://github.com/blackbunny/Url-Shortener)
 * http://wepax.com.co/hilly
 * http://www.voyage-prive.com
-* https://delete.im
