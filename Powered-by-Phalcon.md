@@ -6,7 +6,6 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://gazeta.ua
 * http://bhteck.com
 * http://bezbykow.pl
-* http://bhteck.com
 * http://delete.im
 * http://guitarama.ru
 * http://hhf.niden.net
