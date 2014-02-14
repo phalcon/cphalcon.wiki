@@ -7,8 +7,10 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://bhteck.com
 * http://bezbykow.pl
 * http://delete.im
+* http://gazeta.ua 
 * http://guitarama.ru
 * http://hhf.niden.net
+* http://jream.com
 * http://kolibri.io (https://bitbucket.org/philippgerard/kolibri)
 * http://phalconeye.com/
 * http://forum.phalconphp.com
@@ -23,4 +25,4 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://u.dolap.co (https://github.com/blackbunny/Url-Shortener)
 * http://wepax.com.co/hilly
 * http://www.voyage-prive.com
-* http://jream.com
+
