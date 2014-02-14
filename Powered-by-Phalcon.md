@@ -3,9 +3,8 @@
 Share with the community your work using Phalcon. Feel free to update this page with websites/applications that are currently using Phalcon. If the app/site does not have a public website just add its name and company behind it. Thanks for supporting the project!
 
 ###1.x
-* http://gazeta.ua
-* http://bhteck.com
 * http://bezbykow.pl
+* http://bhteck.com
 * http://delete.im
 * http://gazeta.ua 
 * http://guitarama.ru
