@@ -3,10 +3,10 @@
 Share with the community your work using Phalcon. Feel free to update this page with websites/applications that are currently using Phalcon. If the app/site does not have a public website just add its name and company behind it. Thanks for supporting the project!
 
 ###1.x
-* http://gazeta.ua 
-* http://bezbykow.pl
-* http://bhteck.com
+* http://gazeta.ua
+* http://www.cloud9living.com/
 * http://delete.im
+* http://bhteck.com
 * http://forum.phalconphp.com
 * http://www.euzen.mx/
 * http://guitarama.ru
@@ -16,6 +16,7 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://kolesa.kz
 * http://krisha.kz
 * http://beta.host.fm
+* http://bezbykow.pl
 * http://momsclubofcharlestown.org
 * http://adverts.eu1.frbit.net (https://github.com/chaban/city_site)
 * http://phalconeye.com/
