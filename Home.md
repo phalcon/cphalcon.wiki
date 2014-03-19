@@ -22,3 +22,4 @@ Here are some useful links:
 **Other**
 * [New Feature Requests (NFR) guide] (https://github.com/phalcon/cphalcon/wiki/New-Feature-Request---NFR)
 * [New Pull Request (PR) guide] (https://github.com/phalcon/cphalcon/wiki/Pull-Request-PR)
+* [Submit a Reproducible Test] (https://github.com/phalcon/cphalcon/wiki/Submit-Reproducible-Test)
