@@ -39,7 +39,7 @@ var_dump($_COOKIE);
 
 Depending on your application type, you can follow these skeletons to reproduce the bug:
 
-## Database Related
+## Database
 Remember to add to the script how you registered the database service:
 
 ```php
@@ -76,7 +76,20 @@ echo $app->handle->getContent()
 
 ```
 
+## Micro application
+Follow this structure to create the script:
 
+```php
+<?php
+
+$di = new \Phalcon\DI\FactoryDefault();
+
+$app = new \Phalcon\Mvc\Micro($di);
+
+//define your routes here
+
+$app->handle();
+```
 
 
 
