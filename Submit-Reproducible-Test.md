@@ -1,5 +1,6 @@
-If you have found a bug it is important to add relevant information to allow us to reproduce the bug and fix it quicker.
+If you have found a bug it is important to add relevant reproducibility information to your issue to allow us to reproduce the bug and fix it quicker. If you have the application publicly on Github please submit the repository address along with the issue description. You can also use [Gist](https://gist.github.com/) to post any code you want to share with us.
 
+# Creating a small script
 A small single-file script is usually the best way to reproduce a problem:
 
 ```php
@@ -37,7 +38,7 @@ var_dump($_SESSION);
 var_dump($_COOKIE);
 ```
 
-Depending on your application type, you can follow these skeletons to reproduce the bug:
+Depending on your application, you can use these skeletons in order to create your own script and reproduce the bug:
 
 ## Database
 Remember to add to the script how you registered the database service:
@@ -76,6 +77,31 @@ echo $app->handle->getContent()
 
 ```
 
+Include models and controllers as part of the test:
+
+```php
+$di  = new \Phalcon\DI\FactoryDefault();
+
+//other services
+
+$app = new \Phalcon\Mvc\Application();
+$app->setDi($di);
+
+class IndexController extends Phalcon\Mvc\Controller
+{
+    public function indexAction() { 
+          /* your content here */
+    }
+}
+
+class Users extends Phalcon\Mvc\Model
+{
+}
+
+echo $app->handle->getContent()
+
+```
+
 ## Micro application
 Follow this structure to create the script:
 
@@ -91,6 +117,7 @@ $app = new \Phalcon\Mvc\Micro($di);
 $app->handle();
 ```
 
+## Dispatcher
 
 
 
