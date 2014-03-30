@@ -94,3 +94,56 @@ Setting up the dropdowns in the view
 The controller then grabs the id and finds the records in the database that match that nation id.
 
 After that is done we loop through each result and store it in an array. Finally, we spit out the date.
+
+###Extra - Repopulating the form field 
+
+The code above worked great for me when running through the forms the first time. On subsequent runs if the nation was already set it would not repopulate the state dropdown correctly. I wanted to extend its functionality so that I could use it on a user profile page and the state dropdown would repopulate with the correct state if chosen.
+
+First we have to pass our object into the form that contains our dropdowns:
+
+
+```
+$this->view->form = new \Project\Module\Forms\UserProfileForm($user, array());
+```
+
+```
+class UserProfileForm extends Form
+{
+
+    public function initialize($entity = null, $options = null)
+
+```
+
+Then when we render our state dropdown we check to see if our $entity was passed:
+
+```
+        /**
+         * state
+         */
+            if (isset($options["nation_id"]))
+            {
+                $state = new Select('state_id', \Project\Module\Models\States::find(array(
+                        "columns"   =>  array("state_id, state_name"),
+                        "conditions"=>  "state_parent_id = :id:",
+                        "bind"      =>  array("id"=>$options["nation_id"])
+                    )), array(
+                        "useEmpty" => true,
+                        "emptyText" => 'None Specified',
+                        'using' => array('state_id', 'state_name'))
+                );
+            }
+            else
+            {
+                $state = new Select('state_id', array(null=>'None Specified'));
+            }
+
+            $state->setLabel('State');
+
+            $this->add($state);
+```
+
+
+
+
+
+
