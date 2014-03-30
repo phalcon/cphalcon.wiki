@@ -120,12 +120,12 @@ Then when we render our state dropdown we check to see if our $entity was passed
         /**
          * state
          */
-            if (isset($options["nation_id"]))
+            if (isset($entity))
             {
                 $state = new Select('state_id', \Project\Module\Models\States::find(array(
                         "columns"   =>  array("state_id, state_name"),
                         "conditions"=>  "state_parent_id = :id:",
-                        "bind"      =>  array("id"=>$options["nation_id"])
+                        "bind"      =>  array("id"=>$entity->nation_id)
                     )), array(
                         "useEmpty" => true,
                         "emptyText" => 'None Specified',
