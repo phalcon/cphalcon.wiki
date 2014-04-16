@@ -5,6 +5,7 @@ Share with the community your work using Phalcon. Feel free to update this page 
 ###1.x
 * http://gazeta.ua
 * http://www.cloud9living.com/
+* http://codezeus.com
 * http://delete.im
 * http://bhteck.com
 * http://forum.phalconphp.com
