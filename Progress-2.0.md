@@ -9,26 +9,26 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Acl</td>
-		<td>90%</td>
-		<td>0%</td>
-		<td>Problems with role inheritance</td>
+		<td>99%</td>
+		<td>50%</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>Assets</td>
-		<td>50%</td>
+		<td>99%</td>
 		<td>0%</td>
-		<td>Implement bindings for Jsmin/Cssmin</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>Annotations</td>
-		<td>90%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>50%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Cache</td>
 		<td>95%</td>
-		<td>0%</td>
+		<td>50%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -39,21 +39,21 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Config</td>
-		<td>60%</td>
-		<td>0%</td>
+		<td>80%</td>
+		<td>50%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Crypt</td>
-		<td>20%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Db</td>
 		<td>60%</td>
-		<td>0%</td>
-		<td>Problems accessing internal PDO structures</td>
+		<td>50%</td>
+		<td>Missing PostgreSQL, SQLIte and Oracle</td>
 	</tr>
 	<tr>
 		<td>DI</td>
@@ -63,152 +63,152 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	</tr>
 	<tr>
 		<td>Escaper</td>
-		<td>40%</td>
-		<td>0%</td>
-		<td>Implement bindings for C filters</td>
+		<td>90%</td>
+		<td>80%</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>Events</td>
 		<td>90%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Filter</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Flash</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Forms</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>HTTP</td>
 		<td>90%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Image</td>
 		<td>90%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Loader</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Logger</td>
-		<td>60%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\ORM</td>
-		<td>90%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\ODM</td>
-		<td>90%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Micro</td>
-		<td>90%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Application</td>
-		<td>95%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Dispatcher</td>
 		<td>100%</td>
-		<td>100%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Router</td>
 		<td>100%</td>
-		<td>100%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Url</td>
-		<td>90%</td>
-		<td>0%</td>
-		<td>Implement replace_paths in Zephir</td>
+		<td>99%</td>
+		<td>80%</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\View</td>
+		<td>99%</td>
 		<td>80%</td>
-		<td>0%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Volt</td>
-		<td>90%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Paginator</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Security</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>50%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Queue</td>
-		<td>95%</td>
-		<td>0%</td>
+		<td>99%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Session</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>90%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Tag</td>
 		<td>90%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Translate</td>
 		<td>100%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Validation</td>
 		<td>90%</td>
-		<td>0%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 		<tr>
