@@ -4,7 +4,7 @@ A NFR is a short document explaining how a new feature request must work, how it
 * A short documentation
 * If the feature is already implemented in other frameworks, a short explanation of how that was implemented and its advantages
 
-In the following cases a new feature request will rejected:
+In the following cases a new feature request will be rejected:
 
 *  The feature makes the framework slow
 *  The feature doesn't provide any value to the framework
@@ -12,7 +12,7 @@ In the following cases a new feature request will rejected:
 *  The NFR doesn't follow the current guidelines/philosophy of the framework
 *  The NFR affects/breaks applications developed in current/older versions (>0.5.0) of the framework
 *  The OP doesn't provide feedback/input when requested
-*  It's technically impossible of implement
+*  It's technically impossible to implement
 *  It's a functionality that only will be used on development/testing stages
 
 To send a NFR you don't need to provide C-code or develop the feature, the NFR is just about explain the goal of the NFR. 
