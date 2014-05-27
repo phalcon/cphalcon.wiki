@@ -3,6 +3,7 @@
 Share with the community your work using Phalcon. Feel free to update this page with websites/applications that are currently using Phalcon. If the app/site does not have a public website just add its name and company behind it. Thanks for supporting the project!
 
 ###1.x
+* http://www.oisie.com/
 * http://gazeta.ua
 * http://www.cloud9living.com/
 * http://codezeus.com
