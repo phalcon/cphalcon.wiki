@@ -9,7 +9,6 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://codezeus.com
 * http://delete.im
 * http://bhteck.com
-* http://forum.phalconphp.com
 * http://www.euzen.mx/
 * http://guitarama.ru
 * http://hhf.niden.net
@@ -32,3 +31,6 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://www.randomstorm.com
 * http://www.voyage-prive.com
 * http://nhachung.vn (migrating from cakephp)
+
+###2.x
+* http://forum.phalconphp.com
