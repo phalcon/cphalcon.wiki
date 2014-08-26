@@ -33,6 +33,7 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://www.voyage-prive.com
 * http://nhachung.vn (migrating from cakephp)
 * http://toolsion.com
+* http://kingofeps.tv
 
 ###2.x
 * http://forum.phalconphp.com
