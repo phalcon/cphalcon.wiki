@@ -10,7 +10,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Acl</td>
 		<td>99%</td>
-		<td>50%</td>
+		<td>90%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -22,7 +22,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Annotations</td>
 		<td>99%</td>
-		<td>50%</td>
+		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -46,19 +46,19 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Crypt</td>
 		<td>99%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Db</td>
-		<td>60%</td>
-		<td>50%</td>
-		<td>Missing PostgreSQL, SQLIte and Oracle</td>
+		<td>90%</td>
+		<td>80%</td>
+		<td>Missing Oracle</td>
 	</tr>
 	<tr>
 		<td>DI</td>
 		<td>100%</td>
-		<td>90%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -70,13 +70,13 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Events</td>
 		<td>90%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Filter</td>
 		<td>100%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -88,7 +88,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Forms</td>
 		<td>100%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -106,7 +106,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Loader</td>
 		<td>100%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -130,25 +130,25 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Mvc\Micro</td>
 		<td>99%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Application</td>
 		<td>99%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Dispatcher</td>
 		<td>100%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Mvc\Router</td>
 		<td>100%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -166,7 +166,7 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Volt</td>
 		<td>99%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -178,19 +178,19 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Security</td>
 		<td>100%</td>
-		<td>50%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Queue</td>
+		<td>100%</td>
 		<td>99%</td>
-		<td>80%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Session</td>
 		<td>100%</td>
-		<td>90%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -202,19 +202,19 @@ Components migrated in Phalcon 2.0 and their respective porting/testing progress
 	<tr>
 		<td>Translate</td>
 		<td>100%</td>
-		<td>80%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>Validation</td>
-		<td>90%</td>
-		<td>80%</td>
+		<td>100%</td>
+		<td>99%</td>
 		<td></td>
 	</tr>
 		
 		<td>**Total**</td>
 		<td>95%</td>
-		<td>10%</td>
+		<td>87%</td>
                 <td></td>
 	</tr>
 </table>
