@@ -31,7 +31,7 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://fiestasdeoctubre.com.mx
 * http://www.randomstorm.com
 * http://www.voyage-prive.com
-* http://nhachung.vn (migrating from cakephp)
+* http://nhachung.vn
 * http://toolsion.com
 * http://kingofeps.tv
 
