@@ -35,6 +35,7 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://toolsion.com
 * http://kingofeps.tv
 * http://linakun.net (https://github.com/linakun/Poppy-blog)
+* http://lu-srndac.hr 
 
 ###2.x
 * http://forum.phalconphp.com
