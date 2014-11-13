@@ -39,3 +39,4 @@ Share with the community your work using Phalcon. Feel free to update this page 
 
 ###2.x
 * http://forum.phalconphp.com
+* http://www.stolarstwo-giemza.pl
