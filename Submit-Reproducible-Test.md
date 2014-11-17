@@ -120,6 +120,68 @@ $app->handle();
 ### Dispatcher
 
 
+### ORM
+Follow this structure to create the script:
 
+```php
+<?php
+
+use Phalcon\DI,
+    Phalcon\Events\Manager as EventsManager,
+    Phalcon\Db\Adapter\Pdo\Mysql as Connection,
+    Phalcon\Mvc\Model\Manager as ModelsManager,
+    Phalcon\Mvc\Model\Metadata\Memory as ModelsMetaData;
+
+$eventsManager = new EventsManager();
+
+$di = new DI();
+
+$connection = new Connection(array(
+    "host" => "localhost",
+    "username" => "root",
+    "password" => "",
+    "dbname" => "test"
+));
+
+$connection->setEventsManager($eventsManager);
+
+$eventsManager->attach('db',
+    function ($event, $connection) {
+        switch ($event->getType()) {
+            case 'beforeQuery':
+                echo $connection->getSqlStatement(), "<br>\n";
+                break;
+        }
+    }
+);
+
+$di['db'] = $connection;
+$di['modelsManager'] = new ModelsManager();
+$di['modelsMetadata'] = new ModelsMetadata();
+
+if (!$connection->tableExists('user', 'test')) {
+    $connection->execute('CREATE TABLE user (id integer primary key auto_increment, email varchar(120) not null)');
+}
+
+class User extends \Phalcon\Mvc\Model
+{
+    public $id;
+
+    public $email;
+
+    public static function myCustomUserCreator()
+    {
+        $newUser = new User();
+        $newUser->email = 'test';
+        if ($newUser->save() == false) {
+            return false;
+        } else {
+            return $newUser->id;
+        }
+    }
+}
+
+print User::myCustomUserCreator();
+```
 
 
