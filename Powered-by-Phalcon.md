@@ -37,6 +37,7 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://linakun.net (https://github.com/linakun/Poppy-blog)
 * http://lu-srndac.hr 
 * http://ely.by
+* http://wefeedthetroll.com
 
 ###2.x
 * http://forum.phalconphp.com
