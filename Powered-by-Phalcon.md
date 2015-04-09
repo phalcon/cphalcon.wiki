@@ -39,6 +39,7 @@ Share with the community your work using Phalcon. Feel free to update this page 
 * http://lu-srndac.hr 
 * http://ely.by
 * http://wefeedthetroll.com
+* http://smollist.ru
 
 ###2.x
 * http://forum.phalconphp.com
