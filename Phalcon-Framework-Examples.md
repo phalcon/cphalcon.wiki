@@ -4,7 +4,7 @@
 
 * https://github.com/ovr/phalcon-module-skeleton Phalcon modules skeleton
 
-###1.0.0
+###1.x.x
 * https://github.com/phalcon/website - Official Phalcon website
 * https://github.com/phalcon/invo - Invo - Sample application
 * https://github.com/phalcon/forum - Phosphorum
