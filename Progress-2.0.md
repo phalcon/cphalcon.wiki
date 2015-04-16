@@ -1,3 +1,5 @@
+> Warning: This page is old and its content is outdated
+
 Components migrated in Phalcon 2.0 and their respective porting/testing progress:
 
 <table>
