@@ -7,7 +7,6 @@ Here are some useful links:
 * [Download area](http://www.phalconphp.com/download)
 * [Discussion Forum] (http://forum.phalconphp.com)
 * [Stack Overflow #phalcon](http://stackoverflow.com/questions/tagged/phalcon)
-* [Phalcon 2.0 Progress] (https://github.com/phalcon/cphalcon/wiki/Progress-2.0)
 * [Running Static Code Analyzers] (https://github.com/phalcon/cphalcon/wiki/static-code-analyzers)
 
 **Documentation**
@@ -16,7 +15,7 @@ Here are some useful links:
 
 **Resources**
 * [Examples/Links] (https://github.com/phalcon/cphalcon/wiki/Phalcon-Framework-Examples)
-* [Sites Powered by Phalcon](https://github.com/phalcon/cphalcon/wiki/Powered-by-Phalcon)
+* [Sites Powered by Phalcon](http://builtwith.phalconphp.com)
 * [Tutorials](https://github.com/phalcon/cphalcon/wiki/Tutorials)
 
 **Other**
