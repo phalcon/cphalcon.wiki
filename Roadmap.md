@@ -11,11 +11,18 @@ This is a general list, a more detailed list of requirements to develop are the 
      <th>Issue #</th>
  </tr>
  <tr>
-     <td>Implement ViewModels</td>
+     <td>Deprecate PHP 5.3</td>
      <td>2.1.0</td>
      <td>In Progress</td>
      <td></td>
-     <td>476</td>
+     <td></td>
+ </tr>
+ <tr>
+     <td>Unify Mvc\Model\Validation and Validation</td>
+     <td>2.1.0</td>
+     <td>In Progress</td>
+     <td></td>
+     <td></td>
  </tr>
  <tr>
      <td>Support for embedding blocks into other blocks in Volt</td>
@@ -23,13 +30,20 @@ This is a general list, a more detailed list of requirements to develop are the 
      <td>In Progress</td>
      <td></td>
      <td>329</td>
- </tr>
+ </tr> 
  <tr>
      <td>Implement versioning in Assets Manager</td>
      <td>2.1.0</td>
      <td>In Progress</td>
      <td></td>
      <td>639</td>
+ </tr>
+ <tr>
+     <td>Eager Loading</td>
+     <td>2.0.7</td>
+     <td>In Progress</td>
+     <td></td>
+     <td></td>
  </tr>
  <tr>
      <td>Subqueries in PHQL</td>
