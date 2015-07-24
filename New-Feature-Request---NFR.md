@@ -18,6 +18,6 @@ In the following cases a new feature request will be rejected:
 * Submitted/proposed classes/components don't follow the [Single Responsibility Principle](http://en.wikipedia.org/wiki/Single_responsibility_principle) 
 * Static methods aren't allowed
 
-To send a NFR you don't need to provide C-code or develop the feature, the NFR is just about explain the goal of the NFR. 
+To send a NFR you don't need to provide Zephir or C code or develop the feature, the NFR is just about explain the goal of the NFR. 
 
 All NFRs should be posted as a new issue on Github
