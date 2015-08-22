@@ -1,4 +1,4 @@
-> Warning: This page is old and its content is outdated
+> Warning: This page is old and its content is outdated. Phalcon 2 is already released
 
 Components migrated in Phalcon 2.0 and their respective porting/testing progress:
 
