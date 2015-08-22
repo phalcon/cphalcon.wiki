@@ -13,7 +13,7 @@ This is a general list, a more detailed list of requirements to develop are the 
  <tr>
      <td>Deprecate PHP 5.3</td>
      <td>2.1.0</td>
-     <td>In Progress</td>
+     <td>Done</td>
      <td></td>
      <td></td>
  </tr>
