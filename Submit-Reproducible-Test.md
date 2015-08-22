@@ -121,16 +121,16 @@ $app->handle();
 
 
 ### ORM
-Follow this structure to create the script:
+You can provide your own database schema or even better use any of the phalcon test [databases](https://github.com/phalcon/cphalcon/tree/master/unit-tests/schemas). Follow this structure to create the script:
 
 ```php
 <?php
 
-use Phalcon\DI,
-    Phalcon\Events\Manager as EventsManager,
-    Phalcon\Db\Adapter\Pdo\Mysql as Connection,
-    Phalcon\Mvc\Model\Manager as ModelsManager,
-    Phalcon\Mvc\Model\Metadata\Memory as ModelsMetaData;
+use Phalcon\DI;
+use Phalcon\Events\Manager as EventsManager;
+use Phalcon\Db\Adapter\Pdo\Mysql as Connection;
+use Phalcon\Mvc\Model\Manager as ModelsManager;
+use Phalcon\Mvc\Model\Metadata\Memory as ModelsMetaData;
 
 $eventsManager = new EventsManager();
 
@@ -175,13 +175,11 @@ class User extends \Phalcon\Mvc\Model
         $newUser->email = 'test';
         if ($newUser->save() == false) {
             return false;
-        } else {
-            return $newUser->id;
         }
+        return $newUser->id;        
     }
 }
 
-print User::myCustomUserCreator();
+echo User::myCustomUserCreator();
 ```
-
 
