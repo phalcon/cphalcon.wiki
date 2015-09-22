@@ -1,4 +1,4 @@
-## List of all examples - blog posts - gists
+## List of examples - blog posts - gists
 
 ### 2.0
 
