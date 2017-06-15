@@ -1,1 +1,0 @@
-This page was moved to `Read-The-Docs <http://internals.phalconphp.com/>`_
