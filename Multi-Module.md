@@ -1,1 +1,0 @@
-This page was moved to the [documentation](http://docs.phalconphp.com/en/latest/reference/applications.html)
